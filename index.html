@@ -1,0 +1,1406 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ney Nails Studio | Uñas en San Luis Potosí</title>
+<meta name="description" content="Cotiza y aparta tu cita en Ney Nails Studio: gel, rubber, acrílico, softgel y polygel en San Luis Potosí.">
+<meta name="theme-color" content="#C81D52">
+<link rel="icon" href="./NeyNails.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..900;1,9..144,500..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+  /* Se define antes que cualquier <img> para que el fallback siempre exista */
+  function logoFallback(img) {
+    var e = document.createElement('span');
+    e.className = 'emblema ' + img.className;
+    e.setAttribute('role', 'img');
+    e.setAttribute('aria-label', 'Ney Nails Studio');
+    e.innerHTML = '<b>N</b><i>✦</i><i>✦</i><i>✦</i>';
+    img.replaceWith(e);
+  }
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<script async src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js" onload="window.iconos && window.iconos()"></script>
+<style>
+:root{
+  --rosa:#C81D52; --rosa2:#E11D60; --coral:#F27D7D; --coral2:#FFA4A4;
+  --blanco:#FFFFFF; --perla:#FFF5F8; --tinta:#2B2D42; --tinta2:#5C5F7A;
+  --linea:#F3D9E2; --gris:#94A3B8;
+  --plata:linear-gradient(135deg,#E2E8F0 0%,#FFFFFF 45%,#94A3B8 100%);
+  --rebote:cubic-bezier(.34,1.56,.64,1); --suave:cubic-bezier(.22,.8,.26,1);
+  --titulo:'Fraunces',Georgia,serif; --texto:'Plus Jakarta Sans',system-ui,sans-serif;
+  --sombra:0 10px 30px -14px rgba(200,29,82,.35);
+  --sab:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--texto);color:var(--tinta);background:var(--perla);line-height:1.5;overflow-x:clip;padding-bottom:calc(96px + var(--sab))}
+h1,h2,h3{font-family:var(--titulo);line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+button,input,select{font:inherit;color:inherit}
+button{border:0;background:none;cursor:pointer;position:relative;overflow:hidden;transition:transform .35s var(--rebote),box-shadow .3s,background .3s,color .3s,opacity .3s}
+button:active,.btn:active{transform:scale(.95)}
+button:disabled{cursor:not-allowed}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+ul{list-style:none;padding:0}
+.lucide,i[data-lucide]{width:18px;height:18px;flex:none;display:inline-block}
+.cont{width:min(1160px,100% - 32px);margin-inline:auto}
+
+/* ---------- Piezas base ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:999px;font-weight:700;font-size:.95rem;line-height:1.2;text-decoration:none;text-align:center;position:relative;overflow:hidden;transition:transform .35s var(--rebote),box-shadow .3s,opacity .3s}
+.btn-p{background:linear-gradient(120deg,var(--rosa),var(--rosa2));color:#fff;box-shadow:0 10px 22px -10px rgba(200,29,82,.75)}
+.btn-s{background:var(--plata);color:var(--tinta);border:1px solid #CBD5E1;box-shadow:0 6px 16px -10px rgba(43,45,66,.5)}
+.btn-g{background:transparent;color:var(--rosa);border:1.5px solid var(--linea)}
+.btn:disabled{opacity:.45}
+.ancho{width:100%}
+@media(hover:hover){.btn:not(:disabled):hover{transform:translateY(-2px)}}
+.onda{position:absolute;border-radius:50%;background:currentColor;opacity:.25;transform:scale(0);pointer-events:none;animation:onda .65s ease-out forwards}
+@keyframes onda{to{transform:scale(1);opacity:0}}
+.brillo::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.7) 50%,transparent 65%);transform:translateX(-120%);animation:brillo 3.8s ease-in-out infinite}
+@keyframes brillo{0%,45%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+.tarjeta{border:2px solid transparent;border-radius:28px;background:linear-gradient(#fff,#fff) padding-box,var(--plata) border-box;box-shadow:var(--sombra)}
+.divisor{height:2px;border:0;background:linear-gradient(90deg,transparent,#94A3B8 30%,#E2E8F0 50%,#94A3B8 70%,transparent);margin:16px 0}
+
+/* ---------- Logotipo y emblema ---------- */
+.logo{display:block;border-radius:50%;object-fit:contain;background:#fff}
+.logo-s{width:42px;height:42px;border:2px solid #CBD5E1}
+.logo-l{width:clamp(136px,36vw,184px);height:clamp(136px,36vw,184px)}
+.emblema{display:grid;place-items:center;position:relative;background:radial-gradient(circle at 32% 25%,#fff,#FFE3EC 70%,#FFA4A4);color:var(--rosa);container-type:size}
+.emblema b{font-family:var(--titulo);font-style:italic;font-weight:900;font-size:62cqh;line-height:1}
+.emblema i{position:absolute;font-style:normal;color:#94A3B8;font-size:15cqh;line-height:1;animation:destello 2.2s ease-in-out infinite}
+.emblema i:nth-of-type(1){top:14%;right:20%}
+.emblema i:nth-of-type(2){bottom:18%;left:16%;animation-delay:.6s}
+.emblema i:nth-of-type(3){bottom:14%;right:24%;font-size:10cqh;animation-delay:1.1s}
+@keyframes destello{0%,100%{opacity:.35;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(45deg)}}
+
+/* ---------- Preloader ---------- */
+#pre{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:var(--perla);transition:opacity .55s,transform .7s var(--suave)}
+#pre.fuera{opacity:0;transform:scale(1.06);pointer-events:none}
+.pre-c{position:relative;display:grid;place-items:center;gap:18px}
+.pre-c .logo{animation:pulso 1.3s ease-in-out infinite;box-shadow:0 0 0 5px #fff,0 0 0 8px #CBD5E1,0 20px 50px -16px rgba(200,29,82,.55)}
+@keyframes pulso{50%{transform:scale(1.06)}}
+.pre-c p{font-family:var(--titulo);font-style:italic;font-size:1.25rem;color:var(--rosa)}
+.pre-c>span.e{position:absolute;color:#94A3B8;font-size:1.7rem;animation:destello 1.2s ease-in-out infinite}
+
+/* ---------- Header y selector ---------- */
+.top{position:fixed;inset:0 0 auto;z-index:60;height:62px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);border-bottom:1px solid rgba(148,163,184,.4)}
+.top .cont{height:100%;display:flex;align-items:center;justify-content:space-between}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--titulo);font-weight:800;font-size:1.1rem}
+.marca em{color:var(--rosa)}
+.redondo{width:44px;height:44px;min-height:0;padding:0;border-radius:50%}
+.pill{position:fixed;z-index:70;left:12px;right:80px;bottom:calc(12px + var(--sab));height:56px;padding:5px;display:grid;grid-template-columns:1fr 1fr;border-radius:999px;background:rgba(255,255,255,.76);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);border:1px solid #CBD5E1;box-shadow:0 14px 34px -14px rgba(43,45,66,.5)}
+.pill::before{content:"";position:absolute;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);border-radius:999px;background:linear-gradient(120deg,var(--rosa),var(--rosa2));transition:transform .5s var(--rebote)}
+.pill[data-v=admin]::before{transform:translateX(100%)}
+.pill button{border-radius:999px;font-weight:700;font-size:.92rem;display:flex;align-items:center;justify-content:center;gap:7px;color:var(--tinta)}
+.pill button[aria-pressed=true]{color:#fff}
+.conteo{min-width:20px;height:20px;padding:0 6px;border-radius:99px;font-size:.72rem;line-height:20px;background:var(--tinta);color:#fff}
+.vista{animation:entra .6s var(--suave)}
+@keyframes entra{from{opacity:0;transform:translateY(22px) scale(.99)}}
+
+/* ---------- Hero ---------- */
+.hero{--px:0;--py:0;position:relative;overflow:hidden;color:#fff;text-align:center;padding:88px 0 58px;background:radial-gradient(circle at 50% 36%,rgba(255,164,164,.5),transparent 42%),repeating-conic-gradient(from 0deg at 50% 36%,var(--rosa) 0 9deg,#D61D59 9deg 18deg)}
+.hero::after{content:"";position:absolute;inset:auto 0 -1px;height:22px;background:radial-gradient(circle at 16px 22px,var(--perla) 15.5px,transparent 16.5px) 50% 0/32px 22px repeat-x}
+.hero .cont{position:relative;z-index:2;display:grid;justify-items:center;gap:14px}
+.aro{position:relative;padding:7px;border-radius:50%;background:conic-gradient(from 20deg,#E2E8F0,#fff,#94A3B8,#fff,#CBD5E1,#94A3B8,#E2E8F0);box-shadow:0 22px 44px -16px rgba(80,5,30,.7),0 0 0 6px rgba(255,255,255,.22)}
+.hero h1{font-size:clamp(2.6rem,11vw,4.8rem);font-weight:850}
+.hero h1 em{font-weight:600}
+.hero .sub{max-width:34ch;font-weight:500;font-size:1.02rem}
+.estado{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:var(--plata);color:var(--tinta);font-weight:700;font-size:.85rem}
+.estado .pt{color:var(--rosa)}
+.estado.abierta .pt{animation:destello 1.8s infinite}
+.hero .acc{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.hero .dir{display:inline-flex;gap:6px;align-items:center;font-size:.86rem;font-weight:500;text-underline-offset:3px;padding:6px}
+.hero .btn-b{background:#fff;color:var(--rosa)}
+.st{position:absolute;color:#fff;transform:translate(calc(var(--px)*var(--d)*1px),calc(var(--py)*var(--d)*1px));transition:transform .25s ease-out;pointer-events:none}
+.st span{display:block;animation:destello var(--t) ease-in-out infinite;animation-delay:var(--r)}
+.abanico{display:none;position:absolute;top:50%;gap:10px;align-items:flex-end;transform:translate(calc(var(--px)*22px),calc(-50% + var(--py)*22px));transition:transform .3s ease-out}
+.abanico.iz{left:5%;rotate:-14deg}.abanico.de{right:5%;rotate:14deg}
+@media(min-width:1000px){.abanico{display:flex}}
+
+/* ---------- Uñas ilustradas ---------- */
+.una{display:block;position:relative;overflow:hidden;width:var(--w,18px);height:calc(var(--w,18px)*var(--l,1.6));border-radius:50% 50% 44% 44%/58% 58% 20% 20%;background:linear-gradient(170deg,var(--a),var(--b));box-shadow:0 6px 10px -5px rgba(43,45,66,.5),inset 0 0 0 1px rgba(255,255,255,.35)}
+.una::after{content:"";position:absolute;left:22%;top:14%;width:17%;height:56%;border-radius:99px;background:rgba(255,255,255,.75)}
+.trio{display:flex;align-items:flex-end;justify-content:center;gap:3px;width:66px;height:62px;flex:none}
+.trio .una:nth-child(2){margin-bottom:7px}
+
+/* ---------- Avisos ---------- */
+.aviso{display:flex;gap:12px;align-items:center;padding:14px 18px;margin:18px auto 0;border-radius:20px;background:var(--plata);border:1px solid #CBD5E1;font-weight:600;font-size:.93rem}
+.aviso b{color:var(--rosa)}
+
+/* ---------- Cotizador ---------- */
+.zona{display:grid;gap:22px;padding:30px 0;grid-template-columns:minmax(0,1fr);align-items:start}
+@media(min-width:960px){.zona{grid-template-columns:minmax(0,1fr) 340px}}
+#cotizar{scroll-margin-top:74px}
+.wiz{padding:20px 16px 14px}
+@media(min-width:640px){.wiz{padding:30px 30px 18px}}
+.prog{margin-bottom:24px}
+.pasos{display:grid;grid-template-columns:repeat(4,1fr)}
+.pasos button{padding:8px 2px;font-size:.8rem;font-weight:700;color:var(--tinta2);border-radius:12px}
+.pasos button[aria-current=step]{color:var(--rosa)}
+.riel{height:8px;border-radius:99px;background:linear-gradient(90deg,#E2E8F0,#fff,#CBD5E1);box-shadow:inset 0 1px 2px rgba(43,45,66,.18);position:relative;margin:4px 10px 0 0}
+.riel div{height:100%;width:12.5%;border-radius:99px;background:linear-gradient(90deg,var(--coral),var(--rosa2));transition:width .7s var(--rebote);position:relative}
+.riel div::after{content:"✦";position:absolute;right:-11px;top:50%;translate:0 -50%;width:23px;height:23px;display:grid;place-items:center;border-radius:50%;background:var(--plata);border:1px solid #94A3B8;color:var(--rosa);font-size:.8rem}
+.paso{animation:pasoAd .5s var(--suave)}
+.atras .paso{animation-name:pasoAt}
+@keyframes pasoAd{from{opacity:0;transform:translateX(36px)}}
+@keyframes pasoAt{from{opacity:0;transform:translateX(-36px)}}
+.paso h2{font-size:clamp(1.55rem,6vw,2.1rem);font-weight:800;outline:0}
+.paso h3{font-size:1.15rem;font-weight:700;margin:24px 0 10px}
+.paso .ayuda{color:var(--tinta2);margin:6px 0 18px;font-size:.95rem}
+.ops{display:grid;gap:12px}
+@media(min-width:700px){.ops.dos{grid-template-columns:1fr 1fr}.ops.dos>:last-child:nth-child(odd){grid-column:1/-1}.ops.tres{grid-template-columns:repeat(3,1fr)}}
+.op{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:14px;border-radius:22px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--linea)}
+@media(hover:hover){.op:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1.5px var(--coral2),var(--sombra)}}
+.op[aria-pressed=true]{background:linear-gradient(135deg,#E2E8F0,#fff 45%,#D5DCE6);box-shadow:inset 0 0 0 2.5px var(--rosa2),var(--sombra)}
+.op[aria-pressed=true]::before{content:"✦";position:absolute;top:9px;right:11px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--rosa);color:#fff;font-size:.8rem;animation:pop .45s var(--rebote)}
+@keyframes pop{from{transform:scale(0) rotate(-90deg)}}
+.op .tx{flex:1;min-width:0}
+.op strong{display:block;font-family:var(--titulo);font-size:1.12rem;line-height:1.2;padding-right:24px}
+.op small{display:block;color:var(--tinta2);font-size:.84rem;line-height:1.4;margin:3px 0 6px}
+.op .pr{font-weight:800;color:var(--rosa)}
+.op .ti{color:var(--tinta2);font-size:.86rem;font-weight:600;margin-left:8px}
+.drop{display:grid;place-items:center;gap:8px;text-align:center;padding:24px 16px;border-radius:22px;border:2px dashed var(--gris);background:var(--perla);cursor:pointer;position:relative;overflow:hidden;transition:.3s var(--suave)}
+.drop.sobre{border-color:var(--rosa2);background:#FFE3EC;transform:scale(1.015)}
+.drop:focus-within{outline:3px solid var(--tinta);outline-offset:3px}
+.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.drop .lucide{width:30px;height:30px;color:var(--rosa)}
+.drop span{font-size:.88rem;color:var(--tinta2)}
+.previa{display:flex;gap:14px;align-items:center;margin-top:12px;animation:entra .4s var(--suave)}
+.previa img{width:92px;height:92px;object-fit:cover;border-radius:18px;border:3px solid #fff;box-shadow:0 0 0 2px #CBD5E1}
+
+/* Calendario */
+.agenda{display:grid;gap:22px}
+@media(min-width:700px){.agenda{grid-template-columns:1fr 1fr}}
+.cal-t{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.cal-t strong{font-family:var(--titulo);font-size:1.15rem;text-transform:capitalize}
+.cal-t button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:var(--plata);border:1px solid #CBD5E1}
+.cal-t button:disabled{opacity:.35}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal span{font-size:.74rem;font-weight:700;color:var(--tinta2);text-align:center;padding:4px 0}
+.cal button{aspect-ratio:1;border-radius:50% 50% 42% 42%/54% 54% 34% 34%;font-weight:700;font-size:.92rem;background:var(--perla);color:var(--rosa)}
+.cal button:disabled{background:none;color:#8B8FA6;font-weight:500;text-decoration:line-through}
+.cal button[aria-pressed=true]{background:linear-gradient(170deg,var(--rosa2),var(--rosa));color:#fff;transform:scale(1.07)}
+.horas h4{font-size:.86rem;color:var(--tinta2);margin:12px 0 8px}
+.horas h4:first-child{margin-top:0}
+.gh{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gh button{min-height:44px;border-radius:14px;font-weight:700;font-size:.86rem;box-shadow:inset 0 0 0 1.5px var(--linea)}
+.gh button:disabled{color:#8B8FA6;background:#F5F6F9;box-shadow:none;font-weight:500;text-decoration:line-through}
+.gh button[aria-pressed=true]{background:linear-gradient(120deg,var(--rosa),var(--rosa2));color:#fff}
+.comida{margin:14px 0 0;padding:9px;text-align:center;border-radius:12px;font-size:.82rem;font-weight:600;color:var(--tinta2);background:repeating-linear-gradient(135deg,#F1F4F8 0 8px,#fff 8px 16px)}
+.nota{font-size:.84rem;color:var(--tinta2);margin-top:12px}
+
+/* Datos */
+.campos{display:grid;gap:14px}
+@media(min-width:640px){.campos{grid-template-columns:1fr 1fr}}
+.campo label,.campo .et{display:block;font-weight:700;font-size:.88rem;margin-bottom:6px}
+.campo input,.fecha-in{width:100%;min-height:50px;padding:10px 16px;border-radius:16px;border:1.5px solid #CBD5E1;background:#fff;font-size:16px}
+.campo input:focus,.fecha-in:focus{outline:3px solid var(--coral2);border-color:var(--rosa)}
+.campo input[aria-invalid=true]{border-color:var(--rosa2);background:#FFF0F4}
+.error{color:var(--rosa);font-size:.82rem;font-weight:600;margin-top:5px}
+.canal{grid-column:1/-1}
+.canal div{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.canal .op{justify-content:center;font-weight:700;min-height:50px}
+.canal .op::before{display:none!important}
+.banco{position:relative;overflow:hidden;border-radius:24px;padding:22px 20px;background:linear-gradient(135deg,#CBD5E1 0%,#fff 38%,#E2E8F0 60%,#94A3B8 100%);border:1px solid #fff;box-shadow:0 22px 40px -20px rgba(43,45,66,.65),inset 0 0 0 1px rgba(148,163,184,.5);transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .3s ease-out;max-width:440px}
+.banco .fila{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.banco .bn{font-family:var(--titulo);font-weight:800;font-size:1.3rem}
+.chip{width:42px;height:31px;border-radius:8px;background:repeating-linear-gradient(90deg,transparent 0 12px,rgba(43,45,66,.28) 12px 13px),linear-gradient(135deg,#94A3B8,#F8FAFC,#94A3B8);border:1px solid #7C8AA0}
+.banco .clabe{font-weight:800;font-size:clamp(1rem,4.9vw,1.28rem);letter-spacing:.03em;font-variant-numeric:tabular-nums;margin:18px 0 12px;white-space:nowrap}
+.banco small{display:block;font-size:.78rem;color:#454860}
+.banco .btn{position:relative;z-index:2;margin-top:16px;min-height:46px}
+.polit{display:grid;gap:9px;font-size:.9rem}
+.polit li{display:grid;grid-template-columns:18px 1fr;gap:8px}
+.polit li::before{content:"✦";color:var(--rosa2)}
+.acepto{display:flex;gap:12px;align-items:flex-start;padding:14px;margin-top:14px;border-radius:18px;background:var(--perla);font-weight:600;font-size:.92rem;cursor:pointer}
+.acepto input{width:24px;height:24px;flex:none;accent-color:var(--rosa)}
+
+/* Barra viva */
+.viva{position:sticky;bottom:calc(78px + var(--sab));z-index:20;margin-top:24px;padding:8px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;border-radius:28px;background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid #CBD5E1;box-shadow:0 14px 30px -16px rgba(43,45,66,.55)}
+.viva .tot{flex:1;text-align:left;padding:2px 8px;border-radius:14px;min-width:100px}
+.viva .tot b{display:block;font-family:var(--titulo);font-size:1.3rem;line-height:1.1;color:var(--rosa)}
+.viva .tot small{font-size:.77rem;color:var(--tinta2);font-weight:600}
+.viva.final #sig{flex:1 0 100%;order:3}
+.salta{animation:salta .45s var(--rebote)}
+@keyframes salta{40%{transform:scale(1.12)}}
+
+/* Resumen */
+.res{padding:22px;scroll-margin-top:80px}
+.res h2{font-size:1.4rem}
+.res dl{display:grid;gap:10px;margin:0}
+.res dl div{display:flex;justify-content:space-between;gap:14px;font-size:.92rem}
+.res dt{color:var(--tinta2)}
+.res dd{margin:0;text-align:right;font-weight:700}
+.res .foto{width:100%;height:150px;object-fit:cover;border-radius:18px;margin-top:14px;display:block}
+.res .grande{display:flex;justify-content:space-between;align-items:baseline}
+.res .grande b{font-family:var(--titulo);font-size:2rem;color:var(--rosa)}
+@media(min-width:960px){.res{position:sticky;top:80px}}
+
+/* Éxito */
+.exito{text-align:center;display:grid;gap:14px;justify-items:center;padding:10px 0 16px}
+.exito .una{--w:46px;--l:2;--a:#FFA4A4;--b:#C81D52;animation:pop .7s var(--rebote)}
+.exito pre{font-family:var(--texto);white-space:pre-wrap;overflow-wrap:anywhere;text-align:left;width:100%;padding:18px;border-radius:20px;background:var(--perla);font-size:.9rem}
+.exito .acc{display:grid;gap:10px;width:100%}
+@media(min-width:640px){.exito .acc{grid-template-columns:1fr 1fr}.exito .acc>:first-child{grid-column:1/-1}}
+
+footer{padding:26px 0 34px;text-align:center;font-size:.88rem;color:var(--tinta2)}
+footer strong{font-family:var(--titulo);color:var(--tinta);font-size:1.1rem}
+
+/* ---------- Admin ---------- */
+#admin{padding-top:80px;min-height:100vh}
+.puerta{max-width:380px;margin:40px auto;padding:30px 24px;text-align:center;display:grid;gap:16px;justify-items:center}
+.puerta input{text-align:center;letter-spacing:.5em;font-weight:800;font-size:1.4rem}
+.ad-t{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.ad-t h1{font-size:1.45rem}
+.ad-t p{font-size:.85rem;color:var(--tinta2)}
+.ad-g{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.ad-g{grid-template-columns:1fr 1fr}.ad-g .todo{grid-column:1/-1}}
+.bloque{padding:20px}
+.bloque h2{font-size:1.3rem}
+.viaje{transition:background .5s,color .5s}
+.viaje .fila{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.viaje p{font-size:.88rem;color:var(--tinta2);margin-top:4px}
+.viaje.on{background:linear-gradient(130deg,var(--rosa),var(--rosa2)) padding-box,var(--plata) border-box;color:#fff}
+.viaje.on p{color:#fff}
+.tog{width:104px;height:56px;flex:none;border-radius:99px;background:var(--plata);border:1px solid #94A3B8;box-shadow:inset 0 3px 8px rgba(43,45,66,.25);overflow:visible}
+.tog::before{content:"✦";position:absolute;top:4px;left:4px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:1.2rem;color:#fff;background:linear-gradient(140deg,var(--coral),var(--rosa));box-shadow:0 5px 12px -3px rgba(43,45,66,.6);transition:transform .5s var(--rebote)}
+.tog[aria-checked=true]::before{transform:translateX(48px) rotate(180deg)}
+.despliega{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--suave)}
+.despliega>div{overflow:hidden;visibility:hidden;transition:visibility .5s}
+.on .despliega{grid-template-rows:1fr}.on .despliega>div{visibility:visible}
+.despliega label{display:block;font-weight:700;font-size:.88rem;margin:16px 0 6px}
+.despliega .fecha-in{color:var(--tinta);width:calc(100% - 8px);margin:0 4px}
+.despliega p{margin:8px 4px 4px}
+.metal{position:relative;overflow:hidden;background:linear-gradient(135deg,#CBD5E1,#fff 42%,#E2E8F0 65%,#94A3B8);border:1px solid #fff}
+.metal .monto{font-family:var(--titulo);font-weight:850;font-size:clamp(2.3rem,10vw,3.1rem);line-height:1.1;font-variant-numeric:tabular-nums}
+.metal .monto small{font-size:1rem;font-weight:600}
+.metal .cu{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.88rem;font-weight:600;margin:6px 0 12px}
+.barra{height:12px;border-radius:99px;background:rgba(43,45,66,.16);overflow:hidden}
+.barra div{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--coral),var(--rosa));transition:width .9s var(--suave)}
+.tabs{display:flex;gap:6px;margin:14px 0;overflow-x:auto;padding:2px}
+.tabs button{padding:9px 15px;min-height:44px;border-radius:99px;font-weight:700;font-size:.86rem;white-space:nowrap;background:var(--perla)}
+.tabs button[aria-pressed=true]{background:var(--tinta);color:#fff}
+.citas{display:grid;gap:14px}
+@media(min-width:760px){.citas{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}}
+.cita{padding:16px;border-radius:22px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--linea);display:flex;flex-direction:column;gap:12px;animation:entra .5s var(--suave)}
+.cita header{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.cita h3{font-size:1.18rem;overflow-wrap:anywhere}
+.tag{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:99px;font-size:.76rem;font-weight:700;background:var(--plata);border:1px solid #CBD5E1;white-space:nowrap}
+.tag.aprobada{background:var(--rosa);color:#fff;border-color:var(--rosa)}
+.tag.rechazada{background:#E8EAF0}
+.tag .lucide{width:13px;height:13px}
+.cu-c{display:flex;gap:12px;font-size:.88rem;flex:1}
+.cu-c .mini{width:88px;height:88px;border-radius:18px;flex:none;padding:0;border:2px solid #CBD5E1;display:grid;place-items:center;background:var(--perla);font-size:.72rem;color:var(--tinta2)}
+.mini img{width:100%;height:100%;object-fit:cover;display:block}
+.cu-c li b{color:var(--rosa)}
+.cita .acc{display:grid;gap:8px;grid-template-columns:1fr 1fr}
+.cita .acc .btn{font-size:.85rem;padding:8px 10px;min-height:46px}
+.cita .acc .full{grid-column:1/-1}
+.vacio{text-align:center;padding:30px 14px;color:var(--tinta2);grid-column:1/-1}
+.pie{display:flex;gap:12px;align-items:center;padding:14px 18px;font-size:.88rem;font-weight:600}
+.pie .lucide{color:var(--rosa)}
+.demo{display:block;margin:0 auto 10px;padding:12px;font-size:.84rem;font-weight:600;text-decoration:underline;color:var(--tinta2)}
+
+/* ---------- Chat ---------- */
+.burbuja{position:fixed;z-index:71;right:12px;bottom:calc(12px + var(--sab));width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;background:linear-gradient(140deg,var(--coral),var(--rosa) 65%);border:2px solid #fff;box-shadow:0 0 0 1.5px #94A3B8,0 14px 26px -10px rgba(200,29,82,.8)}
+.burbuja .lucide{width:25px;height:25px}
+.chat{position:fixed;z-index:80;inset:auto 10px calc(80px + var(--sab));height:min(540px,calc(100dvh - 160px));display:flex;flex-direction:column;overflow:hidden;transform-origin:100% 100%;animation:abre .4s var(--rebote)}
+@keyframes abre{from{opacity:0;transform:scale(.7) translateY(30px)}}
+@media(min-width:640px){.chat{left:auto;right:20px;width:380px;bottom:90px}}
+.chat header{display:flex;align-items:center;gap:10px;padding:12px 14px;color:#fff;background:linear-gradient(120deg,var(--rosa),var(--rosa2))}
+.chat header div{flex:1;line-height:1.25}
+.chat header small{display:block;font-size:.77rem}
+.chat header button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%}
+.msgs{flex:1;overflow-y:auto;padding:16px 14px;display:flex;flex-direction:column;gap:10px;background:var(--perla)}
+.m{max-width:86%;padding:11px 14px;border-radius:20px 20px 20px 6px;background:#fff;font-size:.91rem;white-space:pre-line;overflow-wrap:anywhere;box-shadow:0 3px 10px -6px rgba(43,45,66,.4);animation:entra .35s var(--suave)}
+.m.yo{align-self:flex-end;border-radius:20px 20px 6px 20px;background:var(--rosa);color:#fff}
+.m.esc{display:flex;gap:5px;padding:15px}
+.m.esc i{width:7px;height:7px;border-radius:50%;background:var(--coral);animation:bota .9s infinite}
+.m.esc i:nth-child(2){animation-delay:.15s}.m.esc i:nth-child(3){animation-delay:.3s}
+@keyframes bota{40%{transform:translateY(-6px)}}
+.chips{display:flex;gap:7px;overflow-x:auto;padding:10px 12px 4px;flex:none}
+.chips button{white-space:nowrap;padding:8px 14px;min-height:40px;border-radius:99px;font-size:.83rem;font-weight:700;background:var(--plata);border:1px solid #CBD5E1}
+.chat form{display:flex;gap:8px;padding:8px 12px 12px}
+.chat form input{flex:1;min-width:0;min-height:46px;padding:8px 16px;border-radius:99px;border:1.5px solid #CBD5E1;font-size:16px}
+
+/* ---------- Toasts y visor ---------- */
+#toasts{position:fixed;z-index:250;top:74px;right:12px;left:12px;display:grid;gap:8px;justify-items:end;pointer-events:none}
+.toast{pointer-events:auto;display:flex;align-items:center;gap:10px;max-width:380px;padding:12px 18px;border-radius:18px;background:var(--tinta);color:#fff;font-weight:600;font-size:.9rem;box-shadow:0 16px 34px -12px rgba(43,45,66,.7);animation:tin .5s var(--rebote)}
+.toast::before{content:"✦";color:var(--coral2)}
+.toast.sale{opacity:0;transform:translateX(60px);transition:.35s}
+.toast button{padding:6px 10px;border-radius:99px;font-weight:800;color:var(--coral2);text-decoration:underline}
+@keyframes tin{from{opacity:0;transform:translateX(80px) scale(.9)}}
+#visor{position:fixed;inset:0;z-index:200;width:100%;display:grid;place-items:center;background:rgba(43,45,66,.86);padding:20px}
+#visor img{max-width:min(92vw,720px);max-height:84vh;border-radius:24px;border:4px solid #E2E8F0}
+
+@media(min-width:960px){
+  body{padding-bottom:20px}
+  .pill{left:50%;right:auto;bottom:auto;top:7px;width:300px;height:48px;margin-left:-150px;box-shadow:none}
+  .burbuja{right:20px;bottom:20px}
+  .viva{bottom:16px}
+  .viva.final #sig{flex:0 1 auto;order:0}
+  .hero{padding:104px 0 70px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+<div id="pre" aria-hidden="true">
+  <div class="pre-c">
+    <span class="e" style="top:-26px;left:-22px">✦</span>
+    <span class="e" style="top:20px;right:-34px;animation-delay:.3s">✦</span>
+    <span class="e" style="bottom:60px;left:-36px;animation-delay:.6s">✦</span>
+    <img class="logo logo-l" src="./NeyNails.png" alt="" onerror="logoFallback(this)">
+    <p>Ney Nails Studio</p>
+  </div>
+</div>
+
+<header class="top">
+  <div class="cont">
+    <a class="marca" href="#clienta" data-act="inicio">
+      <img class="logo logo-s" src="./NeyNails.png" alt="" onerror="logoFallback(this)">
+      <span>Ney <em>Nails</em></span>
+    </a>
+    <a class="btn btn-s redondo" href="https://wa.me/5218129157155" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><i data-lucide="message-circle"></i></a>
+  </div>
+</header>
+
+<nav class="pill" id="pill" data-v="clienta" aria-label="Cambiar de vista">
+  <button type="button" data-act="vista" data-v="clienta" aria-pressed="true"><i data-lucide="sparkles"></i>Clienta</button>
+  <button type="button" data-act="vista" data-v="admin" aria-pressed="false"><i data-lucide="calendar-check"></i>Dueña <span class="conteo" id="conteo" hidden></span></button>
+</nav>
+
+<!-- ================= VISTA CLIENTA ================= -->
+<main id="clienta" class="vista">
+  <section class="hero" id="hero">
+    <div id="estrellas" aria-hidden="true"></div>
+    <div class="cont">
+      <div class="aro"><img class="logo logo-l" src="./NeyNails.png" alt="Logotipo de Ney Nails Studio" onerror="logoFallback(this)"></div>
+      <h1>Ney <em>Nails</em> Studio</h1>
+      <p class="sub">Diseño y aplicación de uñas en San Luis Potosí. Cotiza, elige tu hora y aparta.</p>
+      <div class="estado brillo" id="estado" role="status"></div>
+      <div class="acc">
+        <button type="button" class="btn btn-b" data-act="irCotizar"><i data-lucide="calendar-heart"></i>Cotizar mi cita</button>
+        <a class="btn btn-s" href="https://wa.me/5218129157155" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>WhatsApp</a>
+      </div>
+      <a class="dir" id="mapa" target="_blank" rel="noopener"><i data-lucide="map-pin"></i><span>Av. Venustiano Carranza #1450, Col. Tequisquiapan</span></a>
+    </div>
+  </section>
+
+  <div class="cont">
+    <div class="aviso" id="avisoViaje" hidden></div>
+    <div class="zona" id="cotizar">
+      <section class="tarjeta wiz" id="wiz" aria-label="Cotizador de citas">
+        <div class="prog" id="prog">
+          <div class="pasos">
+            <button type="button" data-act="paso" data-n="1">Servicio</button>
+            <button type="button" data-act="paso" data-n="2">Diseño</button>
+            <button type="button" data-act="paso" data-n="3">Fecha</button>
+            <button type="button" data-act="paso" data-n="4">Datos</button>
+          </div>
+          <div class="riel"><div id="riel"></div></div>
+        </div>
+
+        <section class="paso" data-paso="1">
+          <h2 tabindex="-1">¿Qué te vas a hacer?</h2>
+          <p class="ayuda">Elige tu técnica base. El precio final se arma con el diseño.</p>
+          <div class="ops dos" id="opServ"></div>
+          <h3>¿Traes algo que retirar?</h3>
+          <div class="ops tres" id="opRet"></div>
+        </section>
+
+        <section class="paso" data-paso="2" hidden>
+          <h2 tabindex="-1">¿Qué tan elaborado?</h2>
+          <p class="ayuda">Así apartamos el tiempo justo para tu diseño.</p>
+          <div class="ops" id="opDis"></div>
+          <h3>Foto de referencia (opcional)</h3>
+          <label class="drop" id="drop">
+            <input type="file" id="foto" accept="image/*">
+            <i data-lucide="image-plus"></i>
+            <strong>Arrastra tu foto o toca para elegirla</strong>
+            <span>JPG, PNG o WebP</span>
+          </label>
+          <div class="previa" id="previa" hidden>
+            <img id="previaImg" alt="Tu foto de referencia">
+            <button type="button" class="btn btn-g" data-act="quitarFoto"><i data-lucide="trash-2"></i>Quitar foto</button>
+          </div>
+        </section>
+
+        <section class="paso" data-paso="3" hidden>
+          <h2 tabindex="-1">Elige día y hora</h2>
+          <p class="ayuda" id="ayudaFecha"></p>
+          <div class="agenda">
+            <div>
+              <div class="cal-t">
+                <button type="button" data-act="mes" data-n="-1" id="mesA" aria-label="Mes anterior"><i data-lucide="chevron-left"></i></button>
+                <strong id="mesN" aria-live="polite"></strong>
+                <button type="button" data-act="mes" data-n="1" id="mesB" aria-label="Mes siguiente"><i data-lucide="chevron-right"></i></button>
+              </div>
+              <div class="cal" id="cal"></div>
+              <p class="nota">Lunes a viernes 10:00 am a 6:30 pm. Sábados 10:30 am a 2:00 pm. Domingos cerrado.</p>
+            </div>
+            <div class="horas" id="horas" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <section class="paso" data-paso="4" hidden>
+          <h2 tabindex="-1">Tus datos y anticipo</h2>
+          <p class="ayuda">Con esto Ney puede confirmar tu cita.</p>
+          <div class="campos">
+            <div class="campo">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" autocomplete="name" maxlength="60" placeholder="Nombre y apellido">
+              <p class="error" id="eNombre" hidden>Escribe tu nombre.</p>
+            </div>
+            <div class="campo">
+              <label for="tel">WhatsApp</label>
+              <input id="tel" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="444 123 4567">
+              <p class="error" id="eTel" hidden>Escribe un número de 10 dígitos.</p>
+            </div>
+            <div class="campo canal">
+              <span class="et">¿Por dónde te confirmamos?</span>
+              <div>
+                <button type="button" class="op" data-act="elige" data-g="canal" data-id="WhatsApp" aria-pressed="true"><i data-lucide="message-circle"></i>WhatsApp</button>
+                <button type="button" class="op" data-act="elige" data-g="canal" data-id="Instagram" aria-pressed="false"><i data-lucide="instagram"></i>Instagram</button>
+              </div>
+            </div>
+          </div>
+
+          <h3>Anticipo de $100.00 MXN</h3>
+          <div class="banco brillo" id="banco">
+            <div class="fila"><span class="bn">Nubank</span><span class="chip" aria-hidden="true"></span></div>
+            <p class="clabe">638 180 010 168 592 224</p>
+            <small>Beneficiario</small>
+            <strong>Paloma Neyed Pérez Torres</strong>
+            <button type="button" class="btn btn-p ancho" data-act="clabe"><i data-lucide="copy"></i>Copiar CLABE</button>
+          </div>
+
+          <h3>Políticas del estudio</h3>
+          <ul class="polit" id="polit"></ul>
+          <label class="acepto"><input type="checkbox" id="acepto"><span>Acepto el anticipo de $100, la tolerancia de 15 minutos y avisar cambios con 24 horas.</span></label>
+          <p class="error" id="eAcepto" hidden>Acepta las políticas para continuar.</p>
+        </section>
+
+        <section class="paso" data-paso="5" hidden>
+          <div class="exito">
+            <span class="una" aria-hidden="true"></span>
+            <h2 tabindex="-1">¡Tu solicitud está lista!</h2>
+            <p>Envíala por WhatsApp para que Ney la reciba y la apruebe. Agrega ahí tu comprobante y tu foto de referencia.</p>
+            <pre id="resFinal"></pre>
+            <div class="acc">
+              <a class="btn btn-p brillo" id="waFinal" target="_blank" rel="noopener"><i data-lucide="send"></i>Enviar por WhatsApp</a>
+              <button type="button" class="btn btn-s" data-act="copiarRes"><i data-lucide="copy"></i>Copiar resumen</button>
+              <button type="button" class="btn btn-s" data-act="bajarRes"><i data-lucide="download"></i>Descargar resumen</button>
+              <button type="button" class="btn btn-g" data-act="clabe"><i data-lucide="credit-card"></i>Copiar CLABE</button>
+              <button type="button" class="btn btn-g" data-act="otra"><i data-lucide="plus"></i>Agendar otra cita</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="viva" id="viva">
+          <button type="button" class="btn btn-g redondo" id="ant" data-act="atras" aria-label="Paso anterior"><i data-lucide="arrow-left"></i></button>
+          <button type="button" class="tot" data-act="verRes" aria-label="Ver resumen completo"><b id="vTot">$0</b><small id="vDur">Elige un servicio</small></button>
+          <button type="button" class="btn btn-p" id="sig" data-act="siguiente">Continuar</button>
+        </div>
+      </section>
+
+      <aside class="tarjeta res" id="resumen" aria-label="Resumen de tu cita"></aside>
+    </div>
+  </div>
+
+  <footer>
+    <div class="cont">
+      <hr class="divisor">
+      <strong>Ney Nails Studio</strong>
+      <p>Neyed Paloma Torres Pérez</p>
+      <p>Av. Venustiano Carranza #1450, Col. Tequisquiapan, San Luis Potosí, S.L.P.</p>
+      <p>WhatsApp +52 1 81 2915 7155</p>
+    </div>
+  </footer>
+</main>
+
+<!-- ================= VISTA DUEÑA ================= -->
+<main id="admin" class="vista" hidden>
+  <div class="cont">
+    <form class="tarjeta puerta" id="puerta">
+      <img class="logo logo-s" style="width:76px;height:76px" src="./NeyNails.png" alt="" onerror="logoFallback(this)">
+      <h1 style="font-size:1.7rem">Panel de Ney</h1>
+      <div class="campo" style="width:100%">
+        <label for="pin">PIN de acceso</label>
+        <input id="pin" type="text" inputmode="numeric" maxlength="4" autocomplete="off" value="2026">
+        <p class="error" id="ePin" hidden>PIN incorrecto. Inténtalo otra vez.</p>
+      </div>
+      <button class="btn btn-p ancho" type="submit"><i data-lucide="lock-open"></i>Entrar</button>
+    </form>
+
+    <div id="panel" hidden>
+      <div class="ad-t">
+        <img class="logo logo-s" src="./NeyNails.png" alt="" onerror="logoFallback(this)">
+        <div><h1>Hola, Neyed</h1><p id="hoyTxt"></p></div>
+      </div>
+      <div class="ad-g">
+        <section class="tarjeta bloque viaje" id="viaje">
+          <div class="fila">
+            <div><h2 id="tViaje">Modo Viaje</h2><p id="viajeTxt"></p></div>
+            <button type="button" class="tog" id="tog" role="switch" aria-checked="false" aria-labelledby="tViaje" data-act="viaje"></button>
+          </div>
+          <div class="despliega"><div>
+            <label for="regreso">Fecha de regreso</label>
+            <input type="date" id="regreso" class="fecha-in">
+            <p id="viajeCitas"></p>
+          </div></div>
+        </section>
+
+        <section class="tarjeta bloque metal brillo">
+          <h2>Anticipos recibidos</h2>
+          <p class="monto"><span id="monto">$0</span> <small>MXN</small></p>
+          <p class="cu"><span id="pagados"></span><span id="porPagar"></span></p>
+          <div class="barra" role="progressbar" aria-label="Anticipos pagados" aria-valuemin="0" aria-valuemax="100" id="barra"><div></div></div>
+        </section>
+
+        <section class="tarjeta bloque todo">
+          <h2 id="tBandeja">Citas pendientes por aprobar</h2>
+          <div class="tabs" id="tabs"></div>
+          <div class="citas" id="citas"></div>
+        </section>
+
+        <div class="tarjeta pie todo"><i data-lucide="bell-ring"></i><span>Recordatorios nocturnos programados a las 8:00 pm, un día antes de cada cita.</span></div>
+      </div>
+      <button type="button" class="demo" id="btnDemo" data-act="demo"></button>
+    </div>
+  </div>
+</main>
+
+<!-- ================= CHAT ================= -->
+<button type="button" class="burbuja" id="burbuja" data-act="chat" aria-expanded="false" aria-controls="chat" aria-label="Abrir asistente virtual"><i data-lucide="messages-square"></i></button>
+<section class="chat tarjeta" id="chat" role="dialog" aria-label="Asistente virtual" hidden>
+  <header>
+    <img class="logo logo-s" src="./NeyNails.png" alt="" onerror="logoFallback(this)">
+    <div><strong>Asistente de Ney</strong><small>Precios, técnicas y horarios</small></div>
+    <button type="button" data-act="chat" aria-label="Cerrar asistente"><i data-lucide="x"></i></button>
+  </header>
+  <div class="msgs" id="msgs" aria-live="polite"></div>
+  <div class="chips" id="chips"></div>
+  <form id="chatF">
+    <input id="chatI" aria-label="Escribe tu pregunta" placeholder="Escribe tu pregunta" autocomplete="off" maxlength="200">
+    <button class="btn btn-p redondo" style="width:46px;height:46px" aria-label="Enviar"><i data-lucide="send"></i></button>
+  </form>
+</section>
+
+<div id="toasts" role="status" aria-live="polite"></div>
+<button type="button" id="visor" data-act="visor" aria-label="Cerrar foto" hidden><img alt="Foto de referencia ampliada"></button>
+
+<script>
+(() => {
+'use strict';
+
+/* =====================================================
+   CONFIGURACIÓN (lo que normalmente vas a editar)
+   ===================================================== */
+const CONFIG = {
+  wa: '5218129157155',
+  correo: 'torresneyed@gmail.com',
+  direccion: 'Av. Venustiano Carranza #1450, Col. Tequisquiapan, San Luis Potosí, S.L.P.',
+  clabe: '638180010168592224',
+  beneficiario: 'Paloma Neyed Pérez Torres',
+  banco: 'Nubank',
+  anticipo: 100,
+  pin: '2026',
+  citasDemo: true,        // false = el sitio arranca sin las 3 citas de ejemplo
+  regresoParaTodas: ''    // 'AAAA-MM-DD' = Modo Viaje visible en todos los celulares
+};
+
+const SERVICIOS = [
+  { id:'gel', n:'Gel Semipermanente', p:250, m:60, d:'Esmaltado duradero sobre uña natural con brillo intenso hasta por 21 días.', a:'#F0447D', b:'#C81D52', l:1.5 },
+  { id:'rubber', n:'Rubber', p:320, m:75, d:'Base niveladora flexible que refuerza y protege uñas delgadas o quebradizas.', a:'#FFD3D8', b:'#F27D7D', l:1.55 },
+  { id:'acrilico', n:'Acrílico', p:450, m:120, d:'Extensión estructural de alta resistencia moldeada a tu medida y largo ideal.', a:'#E11D60', b:'#8E1039', l:2.7 },
+  { id:'banoacrilico', n:'Baño de Acrílico', p:360, m:90, d:'Recubrimiento protector sobre tu uña natural para evitar quiebres y dar firmeza.', a:'#FFA4A4', b:'#E11D60', l:1.7 },
+  { id:'softgel', n:'Softgel', p:400, m:90, d:'Extensión ligera de tip completo con apariencia ultra natural y acabado impecable.', a:'#FFF0F0', b:'#FFB9BE', l:2.6 },
+  { id:'polygel', n:'Polygel', p:480, m:120, d:'Híbrido ligero y resistente entre gel y acrílico, cómodo y de fácil mantenimiento.', a:'#F8FAFC', b:'#94A3B8', l:2.7 },
+  { id:'banopolygel', n:'Baño de Polygel', p:380, m:95, d:'Refuerzo ligero sobre uña natural, ideal para quienes buscan durabilidad sin peso extra.', a:'#F27D7D', b:'#B9C3D1', l:1.7 }
+];
+const DISENOS = [
+  { id:'sencillo', n:'Sencillo', p:50, m:20, d:'Un tono, francés o detalles discretos.' },
+  { id:'elaborado', n:'Muy elaborado', p:150, m:45, d:'Varias técnicas, relieve, pedrería o dibujo a mano.' },
+  { id:'largo', n:'Muy elaborado + Largo mayor al #4', p:220, m:75, d:'Diseño completo en uñas extra largas.' }
+];
+const RETIROS = [
+  { id:'no', n:'Sin retiro', p:0, m:0, d:'Llego con uña natural.' },
+  { id:'gel', n:'Retiro sin costo', p:0, m:15, d:'Gel, softgel o trabajo previo de otro salón.' },
+  { id:'acrilico', n:'Retiro de Acrílico', p:100, m:30, d:'Retiro cuidadoso de acrílico.' }
+];
+const POLITICAS = [
+  'Anticipo fijo de $100 MXN antes de las 12:00 am del día en que agendas.',
+  'Tolerancia máxima de 15 minutos. Pasado ese tiempo la cita se cancela.',
+  'Cambios o cancelaciones con 24 horas de anticipación para conservar tu anticipo.',
+  'Recordatorio programado a las 8:00 pm, una noche antes de tu cita.'
+];
+const LIMPIEZA = 15, ANTICIPACION = 180, COMIDA = [780, 900], DIAS_MAX = 60;
+
+/* =====================================================
+   UTILIDADES
+   ===================================================== */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+const busca = (lista, id) => lista.find(x => x.id === id);
+const pesos = n => '$' + n.toLocaleString('es-MX');
+const dos = n => String(n).padStart(2, '0');
+const calma = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Hora de San Luis Potosí aunque el celular esté en otra zona
+const ahora = () => new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Mexico_City' }));
+const iso = d => `${d.getFullYear()}-${dos(d.getMonth() + 1)}-${dos(d.getDate())}`;
+const deIso = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const suma = (s, n) => { const d = deIso(s); d.setDate(d.getDate() + n); return iso(d); };
+const hoy = () => iso(ahora());
+const fechaTxt = s => deIso(s).toLocaleDateString('es-MX', { weekday:'long', day:'numeric', month:'long' });
+const horaTxt = m => { const h = Math.floor(m / 60); return `${h % 12 || 12}:${dos(m % 60)} ${h < 12 ? 'am' : 'pm'}`; };
+const durTxt = m => { const h = Math.floor(m / 60), r = m % 60; return [h && `${h} h`, r && `${r} min`].filter(Boolean).join(' ') || '0 min'; };
+
+window.iconos = () => { if (window.lucide) window.lucide.createIcons(); };
+
+function toast(msg, deshacer) {
+  const t = document.createElement('div');
+  t.className = 'toast';
+  const s = document.createElement('span');
+  s.textContent = msg;
+  t.append(s);
+  const sale = () => { t.classList.add('sale'); setTimeout(() => t.remove(), 350); };
+  if (deshacer) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = 'Deshacer';
+    b.onclick = () => { deshacer(); sale(); };
+    t.append(b);
+  }
+  const caja = $('#toasts');
+  caja.append(t);
+  while (caja.children.length > 3) caja.firstChild.remove();
+  setTimeout(sale, deshacer ? 6000 : 3400);
+}
+
+function confeti() {
+  if (typeof window.confetti !== 'function') return;
+  const base = { colors:['#C81D52', '#E11D60', '#F27D7D', '#FFA4A4', '#E2E8F0', '#94A3B8'], zIndex:260, disableForReducedMotion:true, shapes:['star', 'circle'] };
+  window.confetti({ ...base, particleCount:90, spread:80, origin:{ y:.65 } });
+  setTimeout(() => window.confetti({ ...base, particleCount:50, angle:60, spread:60, origin:{ x:0, y:.7 } }), 220);
+  setTimeout(() => window.confetti({ ...base, particleCount:50, angle:120, spread:60, origin:{ x:1, y:.7 } }), 380);
+}
+
+async function copiar(texto, aviso) {
+  let ok = false;
+  try { await navigator.clipboard.writeText(texto); ok = true; }
+  catch (e) {
+    const a = document.createElement('textarea');
+    a.value = texto;
+    a.style.cssText = 'position:fixed;opacity:0';
+    document.body.append(a);
+    a.select();
+    try { ok = document.execCommand('copy'); } catch (e2) { ok = false; }
+    a.remove();
+  }
+  toast(ok ? aviso : 'No se pudo copiar. Mantén presionado el texto para copiarlo.');
+}
+
+/* =====================================================
+   DATOS (localStorage)
+   ===================================================== */
+const LLAVE = 'neynails_v1';
+let DB = { citas: [], viaje: { on: false, fecha: '' } };
+
+function fotoDemo(a, b, fondo) {
+  const u = (x, y, r) => `<g transform="translate(${x} ${y}) rotate(${r})"><path d="M0 130 C-4 50 8 0 30 0 C52 0 64 50 60 130 Q30 146 0 130Z" fill="url(#g)"/><path d="M15 95 Q12 45 24 18" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" opacity=".75"/></g>`;
+  const s = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="320" height="320" fill="${fondo}"/>${u(26, 118, -10)}${u(94, 80, -3)}${u(166, 80, 3)}${u(236, 108, 10)}<path d="M262 26l7 21 21 7-21 7-7 21-7-21-21-7 21-7z" fill="#94A3B8"/><path d="M48 40l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#fff"/></svg>`;
+  return 'data:image/svg+xml,' + encodeURIComponent(s);
+}
+
+function citasDemo() {
+  const dias = [];
+  for (let d = suma(hoy(), 1); dias.length < 3; d = suma(d, 1)) if (deIso(d).getDay() !== 0) dias.push(d);
+  const c = hoy();
+  return [
+    { id:'DEMO1', demo:true, nombre:'Mariana López', tel:'4440000001', canal:'WhatsApp', srv:'softgel', dis:'elaborado', ret:'no', fecha:dias[0], min:630, estado:'pendiente', pagado:true, creada:c, foto:fotoDemo('#FFE3EC', '#E11D60', '#FFD3D8') },
+    { id:'DEMO2', demo:true, nombre:'Sofía Ramírez', tel:'4440000002', canal:'Instagram', srv:'gel', dis:'sencillo', ret:'gel', fecha:dias[1], min:660, estado:'pendiente', pagado:false, creada:c, foto:fotoDemo('#E11D60', '#C81D52', '#E2E8F0') },
+    { id:'DEMO3', demo:true, nombre:'Fernanda Castillo', tel:'4440000003', canal:'WhatsApp', srv:'acrilico', dis:'largo', ret:'acrilico', fecha:dias[2], min:deIso(dias[2]).getDay() === 6 ? 630 : 900, estado:'pendiente', pagado:false, creada:c, foto:fotoDemo('#F8FAFC', '#94A3B8', '#FFA4A4') }
+  ];
+}
+
+function guardar() {
+  try { localStorage.setItem(LLAVE, JSON.stringify(DB)); return true; }
+  catch (e) { return false; }
+}
+function cargar() {
+  let d = null;
+  try { d = JSON.parse(localStorage.getItem(LLAVE)); } catch (e) { d = null; }
+  if (d && Array.isArray(d.citas) && d.viaje) DB = d;
+  else { DB = { citas: CONFIG.citasDemo ? citasDemo() : [], viaje: { on:false, fecha:'' } }; guardar(); }
+}
+
+/* =====================================================
+   REGLAS DE AGENDA
+   ===================================================== */
+function calc(c) {
+  const partes = [busca(SERVICIOS, c.srv), busca(DISENOS, c.dis), busca(RETIROS, c.ret)].filter(Boolean);
+  return { p: partes.reduce((t, x) => t + x.p, 0), m: partes.reduce((t, x) => t + x.m, 0) };
+}
+// Devuelve la fecha de regreso vigente o ''
+function regreso() {
+  const f = [DB.viaje.on ? DB.viaje.fecha : '', CONFIG.regresoParaTodas].filter(Boolean).sort().pop() || '';
+  return f > hoy() ? f : '';
+}
+const limite = () => suma(regreso() || hoy(), DIAS_MAX);
+const diaAbierto = f => f >= hoy() && f >= regreso() && f <= limite() && deIso(f).getDay() !== 0;
+
+function choca(fecha, min, dur, excepto) {
+  return DB.citas.some(c => {
+    if (c.id === excepto || c.estado === 'rechazada' || c.fecha !== fecha) return false;
+    const fin = c.min + calc(c).m;
+    return min < fin + LIMPIEZA && c.min < min + dur + LIMPIEZA;
+  });
+}
+function horarios(fecha, dur) {
+  if (!diaAbierto(fecha)) return [];
+  const sab = deIso(fecha).getDay() === 6, n = ahora();
+  const [ini, fin] = sab ? [630, 840] : [600, 1110];
+  const lista = [];
+  for (let t = ini; t <= fin; t += 30) {
+    if (!sab && t >= COMIDA[0] && t < COMIDA[1]) continue;
+    const cuando = deIso(fecha);
+    cuando.setHours(0, t, 0, 0);
+    let motivo = '';
+    if (cuando - n < ANTICIPACION * 60000) motivo = 'Requiere 3 horas de anticipación';
+    else if (!sab && t < COMIDA[0] && t + dur > COMIDA[0]) motivo = 'No termina antes de la hora de comida';
+    else if (choca(fecha, t, dur)) motivo = 'Horario ocupado';
+    lista.push({ t, ok: !motivo, motivo });
+  }
+  return lista;
+}
+const hayLugar = (f, dur) => horarios(f, dur).some(h => h.ok);
+function proxima(dur) {
+  for (let f = regreso() || hoy(); f <= limite(); f = suma(f, 1)) if (hayLugar(f, dur)) return f;
+  return '';
+}
+
+/* =====================================================
+   COTIZADOR
+   ===================================================== */
+const nuevo = () => ({ srv:'', dis:'', ret:'no', foto:'', fecha:'', min:null, canal:'WhatsApp' });
+let S = nuevo(), paso = 1, mesV = null, ultima = null;
+
+function pintaOpciones() {
+  const precio = (x, mas) => `<span class="pr">${mas ? '+' : ''}${pesos(x.p)} MXN</span><span class="ti">${mas ? '+' : ''}${durTxt(x.m)}</span>`;
+  const op = (g, x, cont) => `<button type="button" class="op" data-act="elige" data-g="${g}" data-id="${x.id}" aria-pressed="${S[g] === x.id}">${cont}</button>`;
+  $('#opServ').innerHTML = SERVICIOS.map(x => {
+    const u = k => `<span class="una" style="--w:19px;--a:${x.a};--b:${x.b};--l:${x.l * k}"></span>`;
+    return op('srv', x, `<span class="trio" aria-hidden="true">${u(.86)}${u(1)}${u(.9)}</span><span class="tx"><strong>${x.n}</strong><small>${x.d}</small>${precio(x)}</span>`);
+  }).join('');
+  $('#opDis').innerHTML = DISENOS.map(x => op('dis', x, `<span class="tx"><strong>${x.n}</strong><small>${x.d}</small>${precio(x, 1)}</span>`)).join('');
+  $('#opRet').innerHTML = RETIROS.map(x => op('ret', x, `<span class="tx"><strong>${x.n}</strong><small>${x.d}</small>${x.id === 'no' ? '<span class="ti" style="margin:0">Sin tiempo extra</span>' : precio(x, 1)}</span>`)).join('');
+}
+
+function elige(g, id) {
+  S[g] = id;
+  $$(`[data-g="${g}"]`).forEach(b => b.setAttribute('aria-pressed', b.dataset.id === id));
+  revisaHora();
+  pintaResumen(true);
+}
+function revisaHora() {
+  if (S.min === null) return;
+  const h = horarios(S.fecha, calc(S).m).find(x => x.t === S.min);
+  if (!h || !h.ok) { S.min = null; toast('La hora elegida ya no está disponible. Elige otra.'); }
+}
+
+let ultTotal = 0;
+function pintaResumen(anima) {
+  const t = calc(S), s = busca(SERVICIOS, S.srv), d = busca(DISENOS, S.dis), r = busca(RETIROS, S.ret);
+  const listo = s ? t : { p:0, m:0 };
+  $('#vTot').textContent = pesos(listo.p);
+  $('#vDur').textContent = s ? `${durTxt(t.m)} · ver resumen` : 'Elige un servicio';
+  if (anima && listo.p !== ultTotal) {
+    const e = $('#vTot');
+    e.classList.remove('salta'); void e.offsetWidth; e.classList.add('salta');
+  }
+  ultTotal = listo.p;
+  const fila = (a, b) => `<div><dt>${a}</dt><dd>${b}</dd></div>`;
+  $('#resumen').innerHTML = `<h2>Tu cita</h2><hr class="divisor"><dl>
+    ${fila('Servicio', s ? `${s.n}<br>${pesos(s.p)}` : 'Por elegir')}
+    ${fila('Diseño', d ? `${d.n}<br>+${pesos(d.p)}` : 'Por elegir')}
+    ${fila('Retiro', r.n + (r.p ? `<br>+${pesos(r.p)}` : ''))}
+    ${fila('Fecha', S.fecha ? fechaTxt(S.fecha) : 'Por elegir')}
+    ${fila('Hora', S.min !== null ? `${horaTxt(S.min)} a ${horaTxt(S.min + t.m)}` : 'Por elegir')}
+    ${fila('Duración', s ? durTxt(t.m) : 'Por calcular')}
+    ${fila('Anticipo para apartar', pesos(CONFIG.anticipo))}</dl>
+    ${S.foto ? `<img class="foto" src="${S.foto}" alt="Tu foto de referencia">` : ''}
+    <hr class="divisor"><div class="grande"><span>Total</span><b>${pesos(listo.p)}</b></div>
+    <hr class="divisor"><ul class="polit" style="font-size:.82rem">${POLITICAS.map(p => `<li>${p}</li>`).join('')}</ul>`;
+}
+
+function falta(n) {
+  if (n === 1 && !S.srv) return 'Elige un servicio para continuar.';
+  if (n === 2 && !S.dis) return 'Elige el nivel de diseño para continuar.';
+  if (n === 3 && (!S.fecha || S.min === null)) return 'Elige día y hora para continuar.';
+  return '';
+}
+function irPaso(n, sinScroll) {
+  for (let i = 1; i < Math.min(n, 5); i++) { const f = falta(i); if (f) { toast(f); n = i; break; } }
+  $('#wiz').classList.toggle('atras', n < paso);
+  paso = n;
+  $$('[data-paso]').forEach(p => { p.hidden = Number(p.dataset.paso) !== n; });
+  $$('.pasos button').forEach(b => {
+    if (Number(b.dataset.n) === n) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current');
+  });
+  $('#riel').style.width = n >= 4 ? '100%' : `${n * 25 - 12.5}%`;
+  $('#prog').hidden = $('#viva').hidden = n === 5;
+  $('#ant').hidden = n === 1;
+  $('#viva').classList.toggle('final', n === 4);
+  const b = $('#sig');
+  b.textContent = n === 4 ? 'Solicitar y Apartar Cita' : 'Continuar';
+  b.classList.toggle('brillo', n === 4);
+  if (n === 3) {
+    if (!S.fecha || !diaAbierto(S.fecha)) { S.fecha = proxima(calc(S).m); S.min = null; }
+    mesV = S.fecha ? S.fecha.slice(0, 7) : hoy().slice(0, 7);
+    pintaAgenda();
+    pintaResumen();
+  }
+  if (!sinScroll) {
+    $('#cotizar').scrollIntoView({ behavior: calma ? 'auto' : 'smooth', block: 'start' });
+    $(`[data-paso="${n}"] h2`).focus({ preventScroll: true });
+  }
+}
+
+/* ---------- Calendario ---------- */
+function pintaAgenda() {
+  const dur = calc(S).m;
+  $('#ayudaFecha').textContent = `Tu cita dura ${durTxt(dur)}. Solo puedes elegir horas donde cabe completa.`;
+  const [y, m] = mesV.split('-').map(Number);
+  const primero = new Date(y, m - 1, 1), n = new Date(y, m, 0).getDate(), hueco = (primero.getDay() + 6) % 7;
+  $('#mesN').textContent = primero.toLocaleDateString('es-MX', { month:'long', year:'numeric' });
+  $('#mesA').disabled = mesV <= hoy().slice(0, 7);
+  $('#mesB').disabled = mesV >= limite().slice(0, 7);
+  let h = ['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'].map(x => `<span>${x}</span>`).join('') + '<span></span>'.repeat(hueco);
+  for (let i = 1; i <= n; i++) {
+    const f = `${mesV}-${dos(i)}`, ok = hayLugar(f, dur);
+    h += `<button type="button" data-act="dia" data-f="${f}" aria-pressed="${f === S.fecha}" aria-label="${fechaTxt(f)}${ok ? '' : ', no disponible'}" ${ok ? '' : 'disabled'}>${i}</button>`;
+  }
+  $('#cal').innerHTML = h;
+  pintaHoras();
+}
+function pintaHoras() {
+  const c = $('#horas');
+  if (!S.fecha) { c.innerHTML = '<p class="nota">No hay horarios libres por ahora. Escríbenos por WhatsApp.</p>'; return; }
+  const l = horarios(S.fecha, calc(S).m), sab = deIso(S.fecha).getDay() === 6;
+  const g = x => `<div class="gh">${x.map(h => `<button type="button" data-act="hora" data-t="${h.t}" aria-pressed="${h.t === S.min}" ${h.ok ? '' : `disabled title="${h.motivo}"`}>${horaTxt(h.t)}</button>`).join('')}</div>`;
+  const tit = `<h4 style="font-size:1rem;color:var(--rosa)">${fechaTxt(S.fecha)}</h4>`;
+  c.innerHTML = tit + (sab ? g(l)
+    : `<h4>Mañana</h4>${g(l.filter(h => h.t < COMIDA[0]))}<p class="comida">1:00 a 3:00 pm · Hora de comida</p><h4>Tarde</h4>${g(l.filter(h => h.t >= COMIDA[1]))}`)
+    + '<p class="nota">Las horas tachadas están ocupadas, no cubren la duración de tu cita o requieren 3 horas de anticipación.</p>';
+}
+
+/* ---------- Foto ---------- */
+function leerFoto(archivo) {
+  if (!archivo) return;
+  if (!/^image\//.test(archivo.type)) { toast('Ese archivo no es una imagen.'); return; }
+  const url = URL.createObjectURL(archivo), im = new Image();
+  im.onload = () => {
+    const k = Math.min(1, 720 / Math.max(im.naturalWidth, im.naturalHeight)), c = document.createElement('canvas');
+    c.width = Math.max(1, Math.round(im.naturalWidth * k));
+    c.height = Math.max(1, Math.round(im.naturalHeight * k));
+    const x = c.getContext('2d');
+    x.fillStyle = '#fff';
+    x.fillRect(0, 0, c.width, c.height);
+    x.drawImage(im, 0, 0, c.width, c.height);
+    S.foto = c.toDataURL('image/jpeg', .72);
+    URL.revokeObjectURL(url);
+    pintaPrevia();
+    toast('Foto de referencia agregada');
+  };
+  im.onerror = () => { URL.revokeObjectURL(url); toast('No pudimos abrir esa foto. Prueba con JPG o PNG.'); };
+  im.src = url;
+}
+function pintaPrevia() {
+  $('#previa').hidden = !S.foto;
+  if (S.foto) $('#previaImg').src = S.foto; else $('#previaImg').removeAttribute('src');
+  pintaResumen();
+}
+
+/* ---------- Envío ---------- */
+const b64 = o => btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const deB64 = s => JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g, '+').replace(/_/g, '/')))));
+
+function textoCita(c) {
+  const t = calc(c), r = busca(RETIROS, c.ret);
+  return [
+    'Ney Nails Studio · Solicitud de cita',
+    `Folio: ${c.id}`,
+    `Nombre: ${c.nombre}`,
+    `WhatsApp: ${c.tel}`,
+    `Confirmar por: ${c.canal}`,
+    `Servicio: ${busca(SERVICIOS, c.srv).n}`,
+    `Diseño: ${busca(DISENOS, c.dis).n}`,
+    `Retiro: ${r.n}`,
+    `Fecha: ${fechaTxt(c.fecha)}`,
+    `Hora: ${horaTxt(c.min)} (${durTxt(t.m)})`,
+    `Total: ${pesos(t.p)} MXN`,
+    '',
+    `Anticipo: ${pesos(CONFIG.anticipo)} MXN antes de las 12:00 am de hoy`,
+    `${CONFIG.banco} · CLABE ${CONFIG.clabe}`,
+    `Beneficiario: ${CONFIG.beneficiario}`,
+    '',
+    `Dirección: ${CONFIG.direccion}`
+  ].join('\n');
+}
+function ligaPanel(c) {
+  if (!location.protocol.startsWith('http')) return '';
+  const datos = [c.id, c.nombre, c.tel, c.canal, c.srv, c.dis, c.ret, c.fecha, c.min, c.creada];
+  return `\n\nNey, abre esta liga para agregarla a tu panel:\n${location.href.split('#')[0]}#cita=${b64(datos)}`;
+}
+
+function enviar() {
+  const nombre = $('#nombre').value.trim();
+  let tel = $('#tel').value.replace(/\D/g, '');
+  if ((tel.length === 12 && tel.startsWith('52')) || (tel.length === 13 && tel.startsWith('521'))) tel = tel.slice(-10);
+  const err = [['#eNombre', '#nombre', nombre.length < 2], ['#eTel', '#tel', tel.length !== 10], ['#eAcepto', '#acepto', !$('#acepto').checked]];
+  err.forEach(([e, i, mal]) => { $(e).hidden = !mal; $(i).setAttribute('aria-invalid', mal); });
+  const primero = err.find(x => x[2]);
+  if (primero) { $(primero[1]).focus(); toast('Revisa los datos marcados.'); return; }
+
+  const h = horarios(S.fecha, calc(S).m).find(x => x.t === S.min);
+  if (!h || !h.ok) { S.min = null; toast('Esa hora se acaba de ocupar. Elige otra.'); irPaso(3); return; }
+
+  const cita = { ...S, id:'NEY' + Date.now().toString(36).slice(-6).toUpperCase(), nombre, tel, estado:'pendiente', pagado:false, creada:hoy() };
+  DB.citas.push(cita);
+  if (!guardar()) {
+    cita.foto = '';
+    toast(guardar() ? 'La foto no cupo en este celular. Envíala por WhatsApp.' : 'Tu navegador no guardó la cita. Envíala por WhatsApp.');
+  }
+  ultima = cita;
+  $('#resFinal').textContent = textoCita(cita);
+  $('#waFinal').href = `https://wa.me/${CONFIG.wa}?text=${encodeURIComponent(textoCita(cita) + ligaPanel(cita))}`;
+  pintaTodo();
+  irPaso(5);
+  toast('Solicitud creada con éxito');
+  confeti();
+}
+
+function reinicia() {
+  S = nuevo();
+  $('#acepto').checked = false;
+  $('#foto').value = '';
+  $$('[data-g="canal"]').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === S.canal));
+  pintaOpciones();
+  pintaPrevia();
+  irPaso(1);
+}
+
+/* ---------- Cita recibida por liga de WhatsApp ---------- */
+function importar() {
+  const m = location.hash.match(/^#cita=([\w-]+)$/);
+  if (!m) return;
+  history.replaceState(null, '', location.pathname + location.search);
+  try {
+    const [id, nombre, tel, canal, srv, dis, ret, fecha, min, creada] = deB64(m[1]);
+    const f = /^\d{4}-\d{2}-\d{2}$/;
+    const valida = /^NEY[A-Z0-9]{1,10}$/.test(id) && typeof nombre === 'string' && /^\d{10}$/.test(tel)
+      && ['WhatsApp', 'Instagram'].includes(canal) && busca(SERVICIOS, srv) && busca(DISENOS, dis) && busca(RETIROS, ret)
+      && f.test(fecha) && f.test(creada) && Number.isInteger(min) && min >= 600 && min <= 1110;
+    if (!valida) throw new Error('datos');
+    if (DB.citas.some(c => c.id === id)) toast('Esta cita ya está en tu panel');
+    else {
+      const c = { id, nombre:nombre.slice(0, 60), tel, canal, srv, dis, ret, fecha, min, creada, foto:'', estado:'pendiente', pagado:false };
+      const cruce = choca(fecha, min, calc(c).m);
+      DB.citas.push(c);
+      guardar();
+      toast(cruce ? 'Cita agregada. Ojo: se cruza con otra.' : 'Cita agregada a tu bandeja');
+    }
+    filtro = 'pendiente';
+    pintaTodo();
+    vista('admin');
+  } catch (e) { toast('La liga de la cita no es válida.'); }
+}
+
+/* =====================================================
+   VISTAS Y ESTADO GENERAL
+   ===================================================== */
+function vista(v) {
+  $('#pill').dataset.v = v;
+  $$('#pill button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v));
+  $('#clienta').hidden = v !== 'clienta';
+  $('#admin').hidden = v !== 'admin';
+  window.scrollTo({ top:0, behavior:'auto' });
+  if (v === 'admin') { montoV = 0; pintaAdmin(); }
+}
+function pintaEstado() {
+  const r = regreso(), e = $('#estado');
+  const dur = 80, abierto = !r && hayLugar(hoy(), dur);
+  e.classList.toggle('abierta', !r);
+  if (r) e.innerHTML = `<span class="pt">✦</span>Modo Viaje hasta ${fechaTxt(r)}`;
+  else if (abierto) e.innerHTML = '<span class="pt">●</span>Agenda Abierta Hoy';
+  else { const p = proxima(dur); e.innerHTML = `<span class="pt">●</span>${p ? 'Próximo lugar: ' + fechaTxt(p) : 'Agenda llena por ahora'}`; }
+  const a = $('#avisoViaje');
+  a.hidden = !r;
+  a.innerHTML = r ? `<i data-lucide="plane"></i><span>Ney está de viaje. Puedes agendar a partir del <b>${fechaTxt(r)}</b>.</span>` : '';
+}
+function pintaTodo() {
+  pintaEstado();
+  if (paso === 3) {
+    if (S.fecha && !diaAbierto(S.fecha)) { S.fecha = proxima(calc(S).m); S.min = null; if (S.fecha) mesV = S.fecha.slice(0, 7); }
+    pintaAgenda();
+  } else if (S.fecha && !diaAbierto(S.fecha)) { S.fecha = ''; S.min = null; }
+  pintaResumen();
+  pintaAdmin();
+  window.iconos();
+}
+
+/* =====================================================
+   PANEL DE LA DUEÑA
+   ===================================================== */
+let filtro = 'pendiente', montoV = 0, abierto = false;
+try { abierto = sessionStorage.getItem('ney_pin') === '1'; } catch (e) { abierto = false; }
+
+function cuenta(hasta) {
+  const e = $('#monto'), desde = montoV, t0 = performance.now();
+  montoV = hasta;
+  if (calma || desde === hasta) { e.textContent = pesos(hasta); return; }
+  const f = t => {
+    const k = Math.min(1, Math.max(0, (t - t0) / 900));
+    e.textContent = pesos(Math.round(desde + (hasta - desde) * (1 - Math.pow(1 - k, 3))));
+    if (k < 1 && montoV === hasta) requestAnimationFrame(f);
+  };
+  requestAnimationFrame(f);
+}
+
+function tarjetaCita(c) {
+  const t = calc(c), r = busca(RETIROS, c.ret), nom = esc(c.nombre);
+  const vence = c.pagado ? 'Anticipo pagado' : c.creada < hoy() ? 'Anticipo vencido' : 'Anticipo vence hoy 12:00 am';
+  const est = { pendiente:'Por aprobar', aprobada:'Aprobada', rechazada:'Cancelada' }[c.estado];
+  const pago = `<button type="button" class="btn btn-s full" data-act="pago" data-id="${c.id}"><i data-lucide="${c.pagado ? 'check-check' : 'banknote'}"></i>${c.pagado ? 'Anticipo pagado · deshacer' : 'Marcar Anticipo $100 Pagado'}</button>`;
+  let acc = '';
+  if (c.estado === 'pendiente') acc = `<button type="button" class="btn btn-p full" data-act="aprobar" data-id="${c.id}"><i data-lucide="check"></i>Aprobar Cita</button>${pago}<button type="button" class="btn btn-g full" data-act="rechazar" data-id="${c.id}"><i data-lucide="x"></i>Rechazar / Cancelar</button>`;
+  if (c.estado === 'aprobada') acc = `<a class="btn btn-p" href="${ligaConfirma(c)}" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>Avisarle</a><a class="btn btn-s" href="${ligaCalendar(c)}" target="_blank" rel="noopener"><i data-lucide="calendar-plus"></i>Calendar</a>${pago}<button type="button" class="btn btn-g full" data-act="rechazar" data-id="${c.id}"><i data-lucide="x"></i>Cancelar cita</button>`;
+  return `<article class="cita">
+    <header><div><h3>${nom}</h3><span class="tag"><i data-lucide="${c.canal === 'Instagram' ? 'instagram' : 'message-circle'}"></i>${esc(c.canal)}</span></div><span class="tag brillo ${c.estado}">${est}</span></header>
+    <div class="cu-c">
+      ${c.foto ? `<button type="button" class="mini" data-act="foto" data-id="${c.id}" aria-label="Ampliar foto de ${nom}"><img src="${esc(c.foto)}" alt=""></button>` : '<span class="mini">Sin foto</span>'}
+      <ul><li><b>${fechaTxt(c.fecha)}, ${horaTxt(c.min)}</b></li><li>${busca(SERVICIOS, c.srv).n}</li><li>${busca(DISENOS, c.dis).n}</li>${c.ret !== 'no' ? `<li>${r.n}</li>` : ''}<li><strong>${durTxt(t.m)} · ${pesos(t.p)}</strong></li><li>${vence}</li></ul>
+    </div>
+    ${acc ? `<div class="acc">${acc}</div>` : ''}
+  </article>`;
+}
+function ligaConfirma(c) {
+  const msj = `Hola ${c.nombre}, tu cita en Ney Nails Studio está confirmada para el ${fechaTxt(c.fecha)} a las ${horaTxt(c.min)}. Tienes 15 minutos de tolerancia. Te esperamos en ${CONFIG.direccion} ✨`;
+  return `https://wa.me/52${c.tel}?text=${encodeURIComponent(msj)}`;
+}
+function ligaCalendar(c) {
+  const t = calc(c), s = m => `${c.fecha.replace(/-/g, '')}T${dos(Math.floor(m / 60))}${dos(m % 60)}00`;
+  const q = new URLSearchParams({ action:'TEMPLATE', text:`${busca(SERVICIOS, c.srv).n} · ${c.nombre}`, dates:`${s(c.min)}/${s(c.min + t.m)}`, ctz:'America/Mexico_City', details:textoCita(c), location:CONFIG.direccion, authuser:CONFIG.correo });
+  return esc('https://calendar.google.com/calendar/render?' + q.toString());
+}
+
+function pintaAdmin() {
+  const nPend = DB.citas.filter(c => c.estado === 'pendiente').length;
+  $('#conteo').hidden = !nPend;
+  $('#conteo').textContent = nPend;
+  $('#puerta').hidden = abierto;
+  $('#panel').hidden = !abierto;
+  if (!abierto || $('#admin').hidden) return;
+
+  $('#hoyTxt').textContent = `Hoy es ${fechaTxt(hoy())}`;
+
+  // 1. Modo viaje
+  const v = DB.viaje, on = v.on && v.fecha > hoy();
+  $('#viaje').classList.toggle('on', on);
+  $('#tog').setAttribute('aria-checked', on);
+  $('#viajeTxt').textContent = on ? `Agenda cerrada hasta el ${fechaTxt(v.fecha)}.` : 'Actívalo para pausar la agenda mientras no estás.';
+  $('#regreso').min = suma(hoy(), 1);
+  $('#regreso').value = on ? v.fecha : '';
+  const antes = on ? DB.citas.filter(c => c.estado !== 'rechazada' && c.fecha >= hoy() && c.fecha < v.fecha).length : 0;
+  $('#viajeCitas').textContent = antes ? `Tienes ${antes} ${antes === 1 ? 'cita' : 'citas'} antes de esa fecha. Avísales para reagendar.` : 'No tienes citas antes de esa fecha.';
+
+  // 2. Anticipos
+  const pag = DB.citas.filter(c => c.pagado).length, pen = DB.citas.filter(c => !c.pagado && c.estado !== 'rechazada').length;
+  cuenta(pag * CONFIG.anticipo);
+  $('#pagados').textContent = `${pag} ${pag === 1 ? 'pagado' : 'pagados'}`;
+  $('#porPagar').textContent = `${pen} ${pen === 1 ? 'pendiente' : 'pendientes'} (límite 12:00 am)`;
+  const pct = pag + pen ? Math.round(pag / (pag + pen) * 100) : 0;
+  $('#barra').setAttribute('aria-valuenow', pct);
+  $('#barra div').style.width = pct + '%';
+
+  // 3. Bandeja
+  const tabs = [['pendiente', 'Pendientes'], ['aprobada', 'Aprobadas'], ['rechazada', 'Canceladas']];
+  $('#tBandeja').textContent = { pendiente:'Citas pendientes por aprobar', aprobada:'Citas aprobadas', rechazada:'Citas canceladas' }[filtro];
+  $('#tabs').innerHTML = tabs.map(([id, n]) => `<button type="button" data-act="filtro" data-id="${id}" aria-pressed="${filtro === id}">${n} ${DB.citas.filter(c => c.estado === id).length}</button>`).join('');
+  const l = DB.citas.filter(c => c.estado === filtro).sort((a, b) => a.fecha.localeCompare(b.fecha) || a.min - b.min);
+  $('#citas').innerHTML = l.length ? l.map(tarjetaCita).join('')
+    : `<p class="vacio">${{ pendiente:'Todo al día. Las nuevas solicitudes aparecerán aquí.', aprobada:'Aún no hay citas aprobadas.', rechazada:'No hay citas canceladas.' }[filtro]}</p>`;
+  $('#btnDemo').textContent = DB.citas.some(c => c.demo) ? 'Quitar citas de ejemplo' : 'Cargar citas de ejemplo';
+  window.iconos();
+}
+
+function cambia(id, datos) {
+  const c = DB.citas.find(x => x.id === id);
+  if (!c) return null;
+  Object.assign(c, datos);
+  if (!guardar()) toast('No se pudo guardar el cambio en este navegador.');
+  pintaTodo();
+  return c;
+}
+
+/* =====================================================
+   ASISTENTE VIRTUAL
+   ===================================================== */
+const CHIPS = ['Precios', 'Técnicas', 'Diseños', 'Horarios', 'Ubicación', 'Anticipo', 'Cambios', 'Quiero agendar'];
+const plano = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+function servicioEn(q) {
+  const reglas = [
+    [/ban[o]s? de (poly ?gel|poligel)/, 'banopolygel'], [/ban[o]s? de acrilico/, 'banoacrilico'], [/soft ?gel/, 'softgel'],
+    [/poly ?gel|poligel/, 'polygel'], [/acrilic/, 'acrilico'], [/rubber|ruber/, 'rubber'], [/\bgel\b|gelish|semipermanente/, 'gel']
+  ];
+  const r = reglas.find(x => x[0].test(q));
+  return r ? busca(SERVICIOS, r[1]) : null;
+}
+function responde(txt) {
+  const q = plano(txt), s = servicioEn(q), r = regreso();
+  if (/retir|quitar/.test(q)) return 'El retiro de gel, softgel o trabajo de otro salón no tiene costo y suma 15 minutos. El retiro de acrílico cuesta $100 MXN y suma 30 minutos.';
+  if (/diferencia|recomiend|conviene|cual me|tecnica/.test(q)) return 'Depende de lo que buscas:\n\nUña natural con color: Gel Semipermanente.\nUña delgada o quebradiza: Rubber.\nMás firmeza sin extensión: Baño de Acrílico o Baño de Polygel.\nLargo con look natural: Softgel.\nLargo resistente: Acrílico, o Polygel si lo quieres más ligero.';
+  if (s) return `${s.n}: ${pesos(s.p)} MXN, ${durTxt(s.m)}.\n${s.d}\n\nA esto se suma el diseño, desde $50 MXN.`;
+  if (/agendar|apartar|cotizar|reservar|quiero (una )?cita/.test(q)) { setTimeout(() => { chat(false); vista('clienta'); irPaso(paso === 5 ? 1 : paso); }, 1300); return 'Claro, te llevo al cotizador para elegir servicio, día y hora ✨'; }
+  if (/anticipo|clabe|deposit|transfer|pag(o|ar)|nubank|tarjeta/.test(q)) return `Tu lugar se aparta con ${pesos(CONFIG.anticipo)} MXN, antes de las 12:00 am del día en que agendas.\n\n${CONFIG.banco}\nCLABE: ${CONFIG.clabe}\n${CONFIG.beneficiario}`;
+  if (/cancel|cambi|reagend|mover/.test(q)) return 'Puedes cambiar o cancelar con 24 horas de anticipación y conservas tu anticipo. Con menos tiempo, el anticipo se pierde.';
+  if (/toleranc|llego tarde|voy tarde|retras/.test(q)) return 'La tolerancia es de 15 minutos. Pasado ese tiempo la cita se cancela, para respetar el horario de las demás clientas.';
+  if (/diseno|elaborad|sencill|largo/.test(q)) return DISENOS.map(d => `${d.n}: +${pesos(d.p)} MXN, +${durTxt(d.m)}`).join('\n') + '\n\nPuedes subir tu foto de referencia en el paso 2.';
+  if (/precio|cuesta|costo|cuanto|cobra|servicio/.test(q)) return SERVICIOS.map(x => `${x.n}: ${pesos(x.p)}`).join('\n') + '\n\nEl diseño se suma aparte: sencillo +$50, muy elaborado +$150.';
+  if (/ubic|direcc|donde|llegar|mapa/.test(q)) return `Estamos en ${CONFIG.direccion} En la portada tienes el enlace a Google Maps.`;
+  if (/horari|hora|abren|abiert|sabado|domingo|dias|viaje/.test(q)) return 'Lunes a viernes: primera cita 10:00 am, última 6:30 pm, con pausa de 1:00 a 3:00 pm.\nSábados: primera 10:30 am, última 2:00 pm.\nDomingos: cerrado.\n\nAgenda con al menos 3 horas de anticipación.' + (r ? `\n\nNey está de viaje. La agenda abre el ${fechaTxt(r)}.` : '');
+  if (/dura|tarda|tiempo/.test(q)) return 'Entre 1 y 2 horas según la técnica, más el tiempo del diseño. El cotizador te da la duración exacta antes de apartar.';
+  if (/whats|telefono|contacto|numero|instagram/.test(q)) return 'Escríbele a Ney por WhatsApp al +52 1 81 2915 7155.';
+  if (/recordatorio/.test(q)) return 'El recordatorio está programado a las 8:00 pm, una noche antes de tu cita.';
+  if (/gracias/.test(q)) return 'Con gusto. Aquí estoy si te surge otra duda ✨';
+  if (/hola|buen|hey/.test(q)) return '¡Hola! ¿Te ayudo con precios, técnicas u horarios?';
+  return 'Esa no la tengo clara. Puedo ayudarte con precios, técnicas, horarios, ubicación y anticipo. Para algo más específico, escríbele a Ney al +52 1 81 2915 7155.';
+}
+function burbujaMsg(txt, mio) {
+  const m = document.createElement('div');
+  m.className = 'm' + (mio ? ' yo' : '');
+  m.textContent = txt;
+  $('#msgs').append(m);
+  $('#msgs').scrollTop = 1e6;
+}
+function pregunta(txt) {
+  burbujaMsg(txt, true);
+  const e = document.createElement('div');
+  e.className = 'm esc';
+  e.innerHTML = '<i></i><i></i><i></i>';
+  $('#msgs').append(e);
+  $('#msgs').scrollTop = 1e6;
+  setTimeout(() => { e.remove(); burbujaMsg(responde(txt)); }, 750);
+}
+function chat(abre) {
+  const c = $('#chat');
+  c.hidden = !abre;
+  $('#burbuja').setAttribute('aria-expanded', abre);
+  if (abre && !$('#msgs').children.length) burbujaMsg('¡Hola! Soy el asistente de Ney Nails Studio. Pregúntame por precios, técnicas, horarios o ubicación ✨');
+  if (abre && matchMedia('(hover:hover)').matches) $('#chatI').focus();
+}
+
+/* =====================================================
+   ACCIONES
+   ===================================================== */
+const ACC = {
+  vista: b => vista(b.dataset.v),
+  inicio: (b, e) => { e.preventDefault(); vista('clienta'); },
+  irCotizar: () => $('#cotizar').scrollIntoView({ behavior: calma ? 'auto' : 'smooth' }),
+  verRes: () => $('#resumen').scrollIntoView({ behavior: calma ? 'auto' : 'smooth', block:'center' }),
+  elige: b => elige(b.dataset.g, b.dataset.id),
+  paso: b => irPaso(Number(b.dataset.n)),
+  siguiente: () => { if (paso === 4) enviar(); else irPaso(paso + 1); },
+  atras: () => irPaso(paso - 1),
+  mes: b => { const [y, m] = mesV.split('-').map(Number); mesV = iso(new Date(y, m - 1 + Number(b.dataset.n), 1)).slice(0, 7); pintaAgenda(); },
+  dia: b => {
+    S.fecha = b.dataset.f; S.min = null;
+    $$('#cal button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    pintaHoras(); pintaResumen();
+  },
+  hora: b => {
+    S.min = Number(b.dataset.t);
+    $$('#horas button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    pintaResumen();
+  },
+  quitarFoto: () => { S.foto = ''; $('#foto').value = ''; pintaPrevia(); },
+  clabe: () => copiar(CONFIG.clabe, '¡CLABE copiada!'),
+  copiarRes: () => copiar(textoCita(ultima), 'Resumen copiado'),
+  bajarRes: () => {
+    const u = URL.createObjectURL(new Blob([textoCita(ultima)], { type:'text/plain;charset=utf-8' })), a = document.createElement('a');
+    a.href = u;
+    a.download = `cita-${ultima.id}.txt`;
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(u), 1000);
+    toast('Resumen descargado');
+  },
+  otra: reinicia,
+  chat: () => chat($('#chat').hidden),
+  chip: b => pregunta(b.textContent),
+  viaje: () => {
+    const on = !(DB.viaje.on && DB.viaje.fecha > hoy());
+    DB.viaje = { on, fecha: on ? suma(hoy(), 7) : '' };
+    guardar();
+    pintaTodo();
+    toast(on ? 'Modo Viaje activado. Ajusta tu fecha de regreso.' : 'Modo Viaje desactivado');
+  },
+  filtro: b => { filtro = b.dataset.id; pintaAdmin(); },
+  aprobar: b => {
+    cambia(b.dataset.id, { estado:'aprobada' });
+    toast('Cita aprobada con éxito');
+    setTimeout(() => toast(`Sincronización simulada con ${CONFIG.correo}`), 700);
+    confeti();
+  },
+  pago: b => {
+    const c = DB.citas.find(x => x.id === b.dataset.id);
+    if (!c) return;
+    cambia(c.id, { pagado: !c.pagado });
+    toast(c.pagado ? 'Anticipo de $100 registrado' : 'Anticipo marcado como pendiente');
+  },
+  rechazar: b => {
+    const c = DB.citas.find(x => x.id === b.dataset.id);
+    if (!c) return;
+    const previo = c.estado;
+    cambia(c.id, { estado:'rechazada' });
+    toast('Cita cancelada. El horario quedó libre.', () => cambia(c.id, { estado: previo }));
+  },
+  foto: b => {
+    const c = DB.citas.find(x => x.id === b.dataset.id);
+    if (!c) return;
+    $('#visor img').src = c.foto;
+    $('#visor').hidden = false;
+    $('#visor').focus();
+  },
+  visor: () => { $('#visor').hidden = true; },
+  demo: () => {
+    const hay = DB.citas.some(c => c.demo);
+    DB.citas = hay ? DB.citas.filter(c => !c.demo) : DB.citas.concat(citasDemo());
+    guardar();
+    pintaTodo();
+    toast(hay ? 'Citas de ejemplo eliminadas' : 'Citas de ejemplo cargadas');
+  }
+};
+
+/* =====================================================
+   INICIO
+   ===================================================== */
+function eventos() {
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-act]');
+    if (b && ACC[b.dataset.act]) ACC[b.dataset.act](b, e);
+  });
+
+  // Onda al tocar
+  document.addEventListener('pointerdown', e => {
+    const b = e.target.closest('button,.btn,.drop');
+    if (!b || b.disabled || b.id === 'visor' || b.id === 'tog' || calma) return;
+    const r = b.getBoundingClientRect(), d = Math.max(r.width, r.height) * 2.2, o = document.createElement('span');
+    o.className = 'onda';
+    o.style.cssText = `width:${d}px;height:${d}px;left:${e.clientX - r.left - d / 2}px;top:${e.clientY - r.top - d / 2}px`;
+    b.append(o);
+    setTimeout(() => o.remove(), 700);
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    if (!$('#visor').hidden) $('#visor').hidden = true;
+    else if (!$('#chat').hidden) { chat(false); $('#burbuja').focus(); }
+  });
+
+  // Foto
+  const drop = $('#drop');
+  $('#foto').addEventListener('change', e => leerFoto(e.target.files[0]));
+  ['dragenter', 'dragover'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.add('sobre'); }));
+  ['dragleave', 'drop'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.remove('sobre'); }));
+  drop.addEventListener('drop', e => leerFoto(e.dataTransfer.files[0]));
+
+  // Formularios
+  $('#nombre').addEventListener('input', () => { $('#eNombre').hidden = true; $('#nombre').removeAttribute('aria-invalid'); });
+  $('#tel').addEventListener('input', () => { $('#eTel').hidden = true; $('#tel').removeAttribute('aria-invalid'); });
+  $('#acepto').addEventListener('change', () => { $('#eAcepto').hidden = true; });
+  $('#puerta').addEventListener('submit', e => {
+    e.preventDefault();
+    const ok = $('#pin').value.trim() === CONFIG.pin;
+    $('#ePin').hidden = ok;
+    if (!ok) return;
+    abierto = true;
+    try { sessionStorage.setItem('ney_pin', '1'); } catch (x) { /* sin almacenamiento: se pedirá de nuevo */ }
+    pintaAdmin();
+    toast('Bienvenida, Neyed');
+  });
+  $('#regreso').addEventListener('change', e => {
+    const f = e.target.value;
+    if (!f) return;
+    if (f <= hoy()) { toast('Elige una fecha posterior a hoy.'); pintaAdmin(); return; }
+    DB.viaje = { on:true, fecha:f };
+    guardar();
+    pintaTodo();
+    toast(`Agenda abierta a partir del ${fechaTxt(f)}`);
+  });
+  $('#chatF').addEventListener('submit', e => {
+    e.preventDefault();
+    const t = $('#chatI').value.trim();
+    if (!t) return;
+    $('#chatI').value = '';
+    pregunta(t);
+  });
+
+  // Parallax del hero e inclinación de la tarjeta
+  if (!calma) {
+    const hero = $('#hero');
+    let mx = 0, my = 0, pend = false;
+    const mueve = () => {
+      pend = false;
+      hero.style.setProperty('--px', mx.toFixed(3));
+      hero.style.setProperty('--py', (my - window.scrollY / 260).toFixed(3));
+    };
+    const pide = () => { if (!pend) { pend = true; requestAnimationFrame(mueve); } };
+    hero.addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; pide(); });
+    addEventListener('scroll', pide, { passive:true });
+    const banco = $('#banco');
+    banco.addEventListener('pointermove', e => {
+      const r = banco.getBoundingClientRect();
+      banco.style.setProperty('--ry', ((e.clientX - r.left) / r.width - .5) * 10 + 'deg');
+      banco.style.setProperty('--rx', (.5 - (e.clientY - r.top) / r.height) * 10 + 'deg');
+    });
+    banco.addEventListener('pointerleave', () => { banco.style.setProperty('--ry', '0deg'); banco.style.setProperty('--rx', '0deg'); });
+  }
+
+  // Sincroniza pestañas del mismo navegador y refresca la regla de 3 horas
+  addEventListener('storage', e => { if (e.key === LLAVE) { cargar(); pintaTodo(); } });
+  addEventListener('hashchange', importar);
+  setInterval(() => { pintaEstado(); if (paso === 3) { revisaHora(); pintaAgenda(); pintaResumen(); } window.iconos(); }, 60000);
+}
+
+function decora() {
+  const pos = [[6, 18], [16, 62], [24, 30], [33, 12], [38, 80], [62, 10], [68, 78], [76, 28], [85, 60], [93, 20], [11, 84], [90, 84], [48, 6], [3, 44], [96, 46]];
+  $('#estrellas').innerHTML = pos.map(([x, y], i) => `<span class="st" style="left:${x}%;top:${y}%;font-size:${12 + (i * 7) % 20}px;--d:${14 + (i * 13) % 44};--t:${2 + (i % 5) * .5}s;--r:${(i % 6) * .35}s"><span>✦</span></span>`).join('')
+    + ['iz', 'de'].map(l => `<div class="abanico ${l}">${[2.2, 2.7, 2.9, 2.5].map((h, i) => `<span class="una" style="--w:46px;--l:${h};--a:${['#FFE3EC', '#F8FAFC', '#FFA4A4', '#fff'][i]};--b:${['#F27D7D', '#94A3B8', '#E11D60', '#FFB9BE'][i]}"></span>`).join('')}</div>`).join('');
+  $('#mapa').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(CONFIG.direccion);
+  $('#polit').innerHTML = POLITICAS.map(p => `<li>${p}</li>`).join('');
+  $('#chips').innerHTML = CHIPS.map(c => `<button type="button" data-act="chip">${c}</button>`).join('');
+}
+
+cargar();
+decora();
+pintaOpciones();
+eventos();
+irPaso(1, true);
+pintaTodo();
+importar();
+setTimeout(() => { const p = $('#pre'); p.classList.add('fuera'); setTimeout(() => p.remove(), 750); }, calma ? 300 : 1500);
+})();
+</script>
+</body>
+</html>
