@@ -40,7 +40,7 @@ function logoRoto(img) {
 html{-webkit-text-size-adjust:100%}
 body{
   background:var(--perla);color:var(--carbon);
-  font-family:var(--texto);font-size:clamp(1.1rem,1.02rem + .38vw,1.3rem);line-height:1.5;
+  font-family:var(--texto);font-size:clamp(1.06rem,1rem + .32vw,1.22rem);line-height:1.5;
   overflow-x:clip;-webkit-font-smoothing:antialiased;
 }
 body.bloqueado{overflow:hidden}
@@ -53,7 +53,6 @@ img{max-width:100%}
 :focus-visible{outline:3px solid currentColor;outline-offset:4px}
 h1,h2,h3{font-family:var(--display);font-weight:900;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
 p{text-wrap:pretty}
-.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 .boton{
   display:inline-flex;align-items:center;justify-content:center;gap:.5em;
@@ -84,9 +83,9 @@ p{text-wrap:pretty}
 
 /* ---------- Lectura, barra y telón ---------- */
 .lectura{
-  position:fixed;inset:0 0 auto;height:6px;z-index:70;pointer-events:none;
+  position:fixed;inset:0 0 auto;height:5px;z-index:70;pointer-events:none;
   clip-path:inset(0 calc(100% - var(--leido,0%)) 0 0);
-  background:linear-gradient(90deg,var(--carbon) 0 16.6%,var(--rosa) 0 33.2%,#CBD5E1 0 49.8%,var(--coral) 0 66.4%,var(--vino) 0 83%,var(--coral2) 0);
+  background:linear-gradient(90deg,var(--carbon) 0 20%,var(--rosa) 0 40%,#820AD1 0 60%,var(--coral) 0 80%,var(--vino) 0);
 }
 .barra{
   position:fixed;z-index:65;top:16px;left:50%;transform:translateX(-50%);
@@ -114,11 +113,6 @@ body[data-vista="duena"] .switch::before{transform:translateX(100%)}
   100%{border-radius:52% 48% 64% 36% / 38% 62% 38% 62%;transform:translate(-6%,6%) rotate(55deg)}
 }
 
-/* ---------- Apariciones ---------- */
-.js [data-r]{opacity:0;transform:translateY(36px);transition:opacity .75s ease,transform .9s var(--salida);transition-delay:var(--d,0s)}
-.js [data-r="zoom"]{transform:scale(.9)}
-.js [data-r].visto{opacity:1;transform:none}
-
 /* ---------- Acceso ---------- */
 .acceso{
   position:fixed;inset:0;z-index:140;overflow:hidden;display:grid;place-content:center;justify-items:center;gap:22px;
@@ -129,120 +123,52 @@ body[data-vista="duena"] .switch::before{transform:translateX(100%)}
 .acceso .f1{width:62vmin;aspect-ratio:1;background:var(--rosa);top:-20vmin;right:-16vmin;--t:14s}
 .acceso .f2{width:48vmin;aspect-ratio:1;background:var(--coral);bottom:-16vmin;left:-14vmin;--t:16s}
 .acceso .f3{width:20vmin;aspect-ratio:1;background:var(--metal);bottom:10vmin;right:10vmin;--t:10s}
-.acceso strong{position:relative;font-family:var(--display);font-weight:900;font-size:clamp(1.8rem,7vw,3.4rem);line-height:1.05;font-variation-settings:"wdth" 100;letter-spacing:-.02em}
+.acceso strong{position:relative;font-family:var(--display);font-weight:900;font-size:clamp(1.8rem,7vw,3.4rem);line-height:1.05;letter-spacing:-.02em}
 .acceso .logo{position:relative}
 
 /* ---------- Hero ---------- */
 .hero{
-  position:relative;overflow:hidden;min-height:100vh;min-height:100svh;
+  position:relative;overflow:hidden;min-height:82vh;
   display:flex;flex-direction:column;justify-content:space-between;gap:28px;
-  padding:108px var(--lado) 52px;background:var(--carmesi);color:#fff;
+  padding:108px var(--lado) 56px;background:var(--carmesi);color:#fff;
 }
-.capa{position:absolute;inset:0;transform:translateY(calc(var(--y,0)*.22px))}
+.capa{position:absolute;inset:0;transform:translateY(calc(var(--y,0)*.18px))}
 .hero .f1{width:max(68vmin,300px);aspect-ratio:1;background:var(--rosa);top:-14vmin;right:-20vmin;--t:22s}
 .hero .f2{width:max(48vmin,220px);aspect-ratio:1;background:var(--vino);bottom:-14vmin;left:-18vmin;--t:26s}
-.hero .f3{width:max(18vmin,90px);aspect-ratio:1;background:var(--coral);bottom:18vh;right:9vw;--t:18s}
-.hero .f4{width:max(8vmin,42px);aspect-ratio:1;background:var(--metal);top:28vh;right:28vw;--t:14s}
-.hero .d1{width:38px;height:38px;top:17%;right:12%}
-.hero .d2{width:24px;height:24px;top:62%;right:36%;animation-delay:-.8s}
-.hero .d3{width:30px;height:30px;bottom:14%;right:10%;animation-delay:-1.3s}
+.hero .f3{width:max(18vmin,90px);aspect-ratio:1;background:var(--coral);bottom:16vh;right:9vw;--t:18s}
+.hero .d1{width:34px;height:34px;top:18%;right:12%}
+.hero .d2{width:22px;height:22px;bottom:20%;right:32%;animation-delay:-.8s}
 .hero-arriba{position:relative;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .estado{display:inline-flex;align-items:center;gap:.6em;min-height:44px;padding:.55em 1.15em;border-radius:99px;background:var(--metal);color:var(--carbon);font-family:var(--ui);font-weight:750;font-size:.9rem;line-height:1.2;text-align:left}
 .estado i{flex:none;width:11px;height:11px;border-radius:50%;background:#16803C;animation:punto 1.8s ease-out infinite}
 .estado.viaje i{border-radius:0;width:14px;height:14px;background:var(--rosa);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:late 1.2s infinite alternate}
 @keyframes punto{0%{box-shadow:0 0 0 0 rgba(22,128,60,.55)}100%{box-shadow:0 0 0 11px rgba(22,128,60,0)}}
-.hero-texto{position:relative;margin-block:auto;max-width:980px}
+.hero-texto{position:relative;margin-block:auto;max-width:960px}
 .hero h1{
   font-family:var(--display);font-weight:900;
-  font-size:clamp(2.8rem,8.8vw,6.4rem);
+  font-size:clamp(2.8rem,8.4vw,6.2rem);
   line-height:.98;letter-spacing:-.025em;
-  font-variation-settings:"wdth" 100;
 }
-.hero-sub{max-width:38ch;margin-top:1em;font-size:1.12em;font-weight:500;line-height:1.45;opacity:.96}
+.hero-sub{max-width:42ch;margin-top:.9em;font-size:1.12em;font-weight:500;line-height:1.45;opacity:.96}
 .hero-botones{position:relative;display:flex;flex-wrap:wrap;gap:12px}
 
-/* ---------- Capítulos ---------- */
-#capitulos{position:relative;z-index:3}
-.cap{
-  position:sticky;top:var(--tope,0px);overflow:clip;min-height:100vh;min-height:100svh;
-  display:grid;align-items:center;border-radius:36px 36px 0 0;background:var(--fondo);color:var(--tinta);
+/* ---------- Sección Asistente Ney IA ---------- */
+.sec-ia{
+  padding:clamp(56px,9vh,96px) var(--lado);
+  background:var(--rosa);color:#fff;
 }
-.cap-1{--fondo:var(--coral2);--tinta:var(--carbon)}
-.cap-2{--fondo:var(--carbon);--tinta:#fff}
-.cap-3{--fondo:#fff;--tinta:var(--carbon)}
-.cap-4{--fondo:var(--rosa);--tinta:#fff}
-.cap-num{position:absolute;right:-.04em;bottom:-.14em;font-family:var(--display);font-weight:900;font-size:min(74vw,68vh);line-height:.8;opacity:.08;pointer-events:none;transform:translateY(calc(var(--p,0)*-60px))}
-.tramos{position:absolute;top:86px;left:var(--lado);right:var(--lado);display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}
-.tramos i{height:4px;border-radius:4px;background:color-mix(in srgb,currentColor 24%,transparent);overflow:hidden}
-.tramos i::after{content:"";display:block;height:100%;background:currentColor;transform:scaleX(var(--v,0));transform-origin:left}
-.tramos .hecho{--v:1}.tramos .actual{--v:var(--avance,0)}
-.cap-dentro{
-  position:relative;display:grid;gap:34px;align-items:center;width:100%;max-width:1320px;margin-inline:auto;
-  padding:118px var(--lado) 62px;
-  transform:scale(calc(1 - var(--tapa,0)*.06));opacity:calc(1 - var(--tapa,0)*.5);transform-origin:50% 40%;
+.sec-ia-dentro{
+  max-width:1160px;margin-inline:auto;
+  display:grid;gap:32px;align-items:center;
 }
-.cap-dentro>*{min-width:0}
-.cap h2{font-size:clamp(2.1rem,8vw,4.4rem);margin-bottom:.38em}
-.cap .cap-texto p{max-width:39ch}
-.cap .cap-texto p+p{margin-top:.7em}
-.jugar{width:100%;max-width:540px;margin-inline:auto}
+.sec-ia h2{font-size:clamp(2rem,6vw,3.6rem);margin-bottom:.35em}
+.sec-ia p{max-width:40ch;font-size:1.08rem}
+.sec-ia p+p{margin-top:.6em}
 
-/* Cap. 1: mano */
-.mano{display:flex;align-items:flex-end;justify-content:center;gap:clamp(6px,2vw,12px);padding-top:42px;--mx:50%}
-.dedo{position:relative;flex:1;max-width:80px;height:var(--h);border-radius:99px 99px 18px 18px;background:linear-gradient(180deg,#EFC0A6,#DFA588);transition:transform .45s var(--salida)}
-.dedo:active{transform:translateY(8px)}
-@media (hover:hover){.dedo:hover{transform:translateY(-8px)}}
-.una{position:absolute;left:12%;right:12%;top:-34px;height:118px;overflow:hidden;background:#FBE6DC;clip-path:var(--forma);transition:clip-path .7s var(--salida)}
-.una span{position:absolute;inset:0}
-.una .color{background:var(--e,transparent);transform:scaleY(0);transform-origin:bottom}
-.una.pinta .color{transform:none;animation:pinta .6s var(--salida)}
-@keyframes pinta{from{transform:scaleY(0)}}
-.una .efecto{opacity:0;transition:opacity .4s .15s}
-.una.pinta[data-a="chrome"] .efecto{opacity:1;background:linear-gradient(112deg,transparent calc(var(--mx) - 46%),rgba(255,255,255,.95) calc(var(--mx) - 10%),rgba(26,20,25,.38) calc(var(--mx) + 5%),rgba(255,255,255,.85) calc(var(--mx) + 22%),transparent calc(var(--mx) + 52%))}
-.una.pinta[data-a="gato"] .efecto{opacity:1;background:linear-gradient(118deg,rgba(26,20,25,.45) calc(var(--mx) - 34%),rgba(255,255,255,.92) var(--mx),rgba(26,20,25,.45) calc(var(--mx) + 34%))}
-.una.pinta[data-a="frances"] .efecto{opacity:1;background:radial-gradient(120% 90% at 50% 105%,transparent 71%,#fff 72%)}
-.una::after{content:"";position:absolute;left:26%;top:30%;width:11%;height:36%;border-radius:9px;background:#fff;opacity:.6}
-.tocador{display:grid;gap:12px;margin-top:22px;padding:16px;border-radius:26px;background:rgba(255,255,255,.68)}
-.tonos{display:flex;justify-content:space-between;gap:6px}
-.tono{width:44px;height:44px;border-radius:50%;background:var(--c);border:3px solid #fff;transition:transform .35s var(--salida),border-radius .35s}
-.tono[aria-pressed="true"]{transform:scale(1.12);border-radius:36%;border-color:var(--carbon)}
-.opciones{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
-.opciones button{min-height:44px;padding:4px;border-radius:13px;background:#fff;font-family:var(--ui);font-weight:700;font-size:.78rem;line-height:1.15;transition:background .3s,color .3s}
-.opciones button[aria-pressed="true"]{background:var(--carbon);color:#fff}
-.mano-msj{margin-top:14px;text-align:center}
-.jugar .centro{display:flex;justify-content:center;margin-top:14px}
-
-/* Cap. 2: reloj */
-.reloj{text-align:center}
-.reloj-hora{display:block;height:1.05em;white-space:nowrap;font-family:var(--display);font-weight:900;font-size:clamp(3.2rem,14vw,5.8rem);line-height:1;color:var(--coral2);font-variant-numeric:tabular-nums}
-.reloj-hora small{font-size:.35em}
-.reloj-msj{min-height:4.6em;margin-top:12px;display:grid;place-items:center;font-weight:500}
-.dia-barra{position:relative;height:52px;border-radius:16px;overflow:hidden;background:#33272F}
-.dia-barra i{position:absolute;top:0;bottom:0;left:var(--a);width:var(--b);background:var(--rosa);transition:left .6s var(--salida),width .6s var(--salida)}
-.dia-barra i.comida{background:repeating-linear-gradient(135deg,#94A3B8 0 8px,#64748B 8px 16px)}
-.dia-barra b{position:absolute;top:0;bottom:0;width:5px;margin-left:-2px;left:var(--x);background:#fff;border-radius:4px}
-.reloj input[type=range]{width:100%;height:44px;margin-top:6px;accent-color:var(--coral2);cursor:pointer}
-.pestanas{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
-.pestanas button{min-height:46px;border-radius:14px;box-shadow:inset 0 0 0 2px #594850;font-family:var(--ui);font-weight:700;font-size:.85rem}
-.pestanas button[aria-pressed="true"]{background:var(--metal);color:var(--carbon);box-shadow:none}
-
-/* Cap. 3: mazo */
-.mazo{position:relative;height:320px;touch-action:pan-y}
-.carta{
-  position:absolute;inset:0 0 42px;padding:26px 24px;border-radius:28px;display:flex;flex-direction:column;justify-content:space-between;
-  background:var(--c);color:var(--t);cursor:grab;user-select:none;-webkit-user-select:none;
-  transition:transform .55s var(--salida),opacity .4s;box-shadow:0 0 0 2px rgba(26,20,25,.08);
-}
-.carta.arrastra{transition:none;cursor:grabbing}
-.carta b{font-family:var(--display);font-weight:900;font-size:clamp(3rem,14vw,4.4rem);line-height:.9;font-variation-settings:"wdth" 92}
-.carta strong{display:block;font-family:var(--display);font-weight:850;font-size:1.28rem;line-height:1.15;margin-bottom:.35em}
-.carta p{font-size:1.03rem;line-height:1.35}
-
-/* Cap. 4: Asistente Ney IA (reemplaza la ruleta) */
 .ia-panel{
   padding:22px;border-radius:28px;background:var(--carbon);color:#fff;
   box-shadow:0 0 0 3px #E2E8F0,0 18px 40px rgba(26,20,25,.28);
-  font-family:var(--ui);
+  font-family:var(--ui);width:100%;max-width:560px;margin-inline:auto;
 }
 .ia-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
 .ia-head-l{display:flex;align-items:center;gap:10px}
@@ -292,13 +218,10 @@ body[data-vista="duena"] .switch::before{transform:translateX(100%)}
 }
 
 /* ---------- Cotizador ---------- */
-.cotizador{position:relative;z-index:3;overflow:clip;padding:190px var(--lado) 0;background:var(--perla)}
-.goteo{position:absolute;inset:0 0 auto;display:flex;height:170px;pointer-events:none}
-.goteo::before{content:"";position:absolute;inset:0 0 auto;height:16px;background:var(--rosa)}
-.goteo i{flex:1;height:var(--h);border-radius:0 0 99px 99px;background:var(--rosa);transform:translateY(calc((var(--g,0) - 1)*100%*var(--k)))}
+.cotizador{position:relative;padding:clamp(56px,8vh,86px) var(--lado) 0;background:var(--perla)}
 .cot-dentro{max-width:1080px;margin-inline:auto}
-.cotizador h2{font-size:clamp(2.2rem,9vw,4.8rem);color:var(--carmesi);margin-bottom:.25em}
-.guia{display:flex;align-items:center;gap:16px;margin:22px 0 22px}
+.cotizador h2{font-size:clamp(2.2rem,8vw,4.4rem);color:var(--carmesi);margin-bottom:.2em}
+.guia{display:flex;align-items:center;gap:16px;margin:20px 0}
 .guia p{position:relative;padding:14px 18px;border-radius:20px 20px 20px 4px;background:#fff;box-shadow:0 0 0 1px #F3CCD8;font-size:1rem;line-height:1.4}
 .pasos{position:sticky;top:78px;z-index:20;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:8px;margin-inline:-6px;border-radius:20px;background:rgba(255,245,248,.96);box-shadow:0 8px 24px rgba(110,18,48,.1)}
 .pasos button{position:relative;overflow:hidden;min-height:46px;border-radius:13px;background:#F9DCE5;color:var(--vino);font-family:var(--ui);font-weight:750;font-size:.82rem}
@@ -307,8 +230,8 @@ body[data-vista="duena"] .switch::before{transform:translateX(100%)}
 .pasos button.hecho::before{background:var(--coral2)}
 .pasos button.actual{color:#fff}
 .pasos span{position:relative}
-.panel{padding:28px 0 40px;min-height:56vh}
-.panel h3{font-size:clamp(1.45rem,6vw,2.2rem);margin-bottom:.5em}
+.panel{padding:28px 0 40px;min-height:52vh}
+.panel h3{font-size:clamp(1.45rem,5.5vw,2.1rem);margin-bottom:.5em}
 .panel h3:not(:first-child){margin-top:1.5em}
 .filtros{display:flex;gap:8px;margin:0 calc(var(--lado)*-1) 18px;padding:4px var(--lado);overflow-x:auto;scrollbar-width:none}
 .filtros::-webkit-scrollbar{display:none}
@@ -378,7 +301,7 @@ body[data-vista="duena"] .switch::before{transform:translateX(100%)}
 .turno:first-child{margin-top:0}
 .nota-h{margin-top:14px;font-family:var(--ui);font-size:.87rem;line-height:1.5}
 
-/* Formulario y tarjeta */
+/* Formulario y Tarjeta Morada estilo Nu */
 .final{display:grid;gap:28px}
 .final>*{min-width:0}
 .campo{margin-bottom:14px}
@@ -387,23 +310,56 @@ body[data-vista="duena"] .switch::before{transform:translateX(100%)}
 .campo textarea{resize:vertical;min-height:86px}
 .campo input:focus,.campo textarea:focus{border-color:var(--carmesi);box-shadow:0 0 0 4px #FFD3DF}
 .error{min-height:1.3em;margin-top:4px;color:#A30F3D;font-family:var(--ui);font-weight:650;font-size:.85rem}
+
+.tarjeta-nu{
+  position:relative;overflow:hidden;padding:24px 24px 20px;border-radius:20px;
+  background:linear-gradient(135deg,#9925F5 0%,#820AD1 45%,#4E077D 100%);
+  color:#FFFFFF;
+  box-shadow:0 18px 38px rgba(78,7,125,.35),inset 0 1px 1px rgba(255,255,255,.35);
+  transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));
+  transition:transform .3s ease-out;
+  font-family:var(--ui);
+}
+.tarjeta-nu::before{
+  content:"";position:absolute;inset:-40%;
+  background:linear-gradient(108deg,transparent 40%,rgba(255,255,255,.22) 50%,transparent 60%);
+  animation:brillo 5.5s ease-in-out infinite;pointer-events:none;
+}
+@keyframes brillo{0%{transform:translateX(-60%)}55%,100%{transform:translateX(60%)}}
+.tarjeta-nu>*{position:relative}
+.nu-top{display:flex;justify-content:space-between;align-items:flex-start}
+.nu-logo{display:block;width:54px;height:auto}
+.nu-mc{display:flex;align-items:center}
+.nu-mc i{width:28px;height:28px;border-radius:50%;display:block}
+.nu-mc i:first-child{background:#EB001B;opacity:.92}
+.nu-mc i:last-child{background:#F79E1B;margin-left:-11px;opacity:.88}
+.nu-mid{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:24px 0 20px}
+.nu-clabe{display:block;font-weight:800;font-size:clamp(1.02rem,4.4vw,1.28rem);font-variant-numeric:tabular-nums;letter-spacing:.03em}
+.nu-label{display:block;font-size:.76rem;color:rgba(255,255,255,.78);margin-top:2px}
+.nu-chip{
+  flex:none;width:44px;height:32px;border-radius:7px;
+  background:linear-gradient(135deg,#E2E8F0 0%,#CBD5E1 48%,#94A3B8 100%);
+  box-shadow:inset 0 0 0 1px #475569;
+  position:relative;overflow:hidden;
+}
+.nu-chip::before,.nu-chip::after{content:"";position:absolute;border:1px solid rgba(51,65,85,.55)}
+.nu-chip::before{inset:8px 0;border-left:0;border-right:0}
+.nu-chip::after{inset:0 13px;border-top:0;border-bottom:0}
+.nu-bot{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin-bottom:16px}
+.nu-titular{font-weight:700;font-size:.86rem;letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.tarjeta-nu .boton{width:100%;background:rgba(255,255,255,.95);color:#4E077D}
+.tarjeta-nu .boton:hover{background:#FFFFFF}
+
+/* Versión oscura/plateada para la tarjeta de anticipos en la vista de Neyed */
 .tarjeta{
   position:relative;overflow:hidden;padding:24px 22px;border-radius:26px;background:var(--metal);color:var(--carbon);
   box-shadow:0 18px 40px rgba(26,20,25,.22),inset 0 0 0 1.5px #fff;
   transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .3s ease-out;
 }
-.tarjeta::before{content:"";position:absolute;inset:-40%;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.9) 50%,transparent 58%);animation:brillo 5s ease-in-out infinite;pointer-events:none}
-@keyframes brillo{0%{transform:translateX(-60%)}55%,100%{transform:translateX(60%)}}
-.tarjeta>*{position:relative}
-.tarjeta-top{display:flex;justify-content:space-between;align-items:center;font-family:var(--display);font-weight:900;font-size:1.3rem}
-.tarjeta-top i{width:46px;height:34px;border-radius:8px;background:linear-gradient(135deg,#94A3B8,#F8FAFC 50%,#64748B);box-shadow:inset 0 0 0 1px #64748B}
-.clabe{display:block;margin:22px 0 4px;font-family:var(--ui);font-weight:800;font-size:clamp(1.02rem,4.6vw,1.4rem);font-variant-numeric:tabular-nums;white-space:nowrap}
-.tarjeta small{display:block;font-family:var(--ui);font-size:.85rem;line-height:1.45}
-.tarjeta .boton{width:100%;margin-top:16px}
 .plazo{margin-top:14px;font-family:var(--ui);font-size:.92rem;line-height:1.5}
-.politicas{margin:4px 0 14px 1.2em;font-family:var(--ui);font-size:.9rem;line-height:1.55}
-.politicas li+li{margin-top:4px}
-.acepta{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:16px;background:#fff;font-family:var(--ui);font-weight:650;font-size:.93rem;line-height:1.4;cursor:pointer}
+.politicas{margin:4px 0 14px 1.2em;font-family:var(--ui);font-size:.92rem;line-height:1.6}
+.politicas li+li{margin-top:5px}
+.acepta{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:16px;background:#fff;font-family:var(--ui);font-weight:650;font-size:.93rem;line-height:1.4;cursor:pointer;box-shadow:inset 0 0 0 1.5px #F3CCD8}
 .acepta input{flex:none;width:24px;height:24px;accent-color:var(--carmesi)}
 
 /* Total en vivo */
@@ -448,15 +404,14 @@ body[data-vista="duena"] .switch::before{transform:translateX(100%)}
 @keyframes sacudir{15%{transform:translateX(-12px)}30%{transform:translateX(10px)}45%{transform:translateX(-7px)}60%{transform:translateX(5px)}80%{transform:translateX(-2px)}}
 
 /* ---------- Cierre ---------- */
-.cierre{position:relative;overflow:hidden;padding:clamp(84px,14vh,150px) var(--lado) 70px;background:var(--carbon);color:#fff}
+.cierre{position:relative;overflow:hidden;padding:clamp(68px,11vh,110px) var(--lado) 64px;background:var(--carbon);color:#fff}
 .cierre .f1{width:46vmin;aspect-ratio:1;right:-14vmin;top:-12vmin;background:var(--vino)}
 .cierre>div:not(.forma){position:relative;max-width:1080px;margin-inline:auto}
-.cierre h2{font-size:clamp(2.3rem,10vw,5.4rem);color:var(--coral2);margin-bottom:.35em}
-.cierre p{max-width:46ch;margin-bottom:1em}
-.cierre .hero-botones{margin:26px 0 42px}
-.franjas{display:flex;height:20px;border-radius:99px;overflow:hidden}
-.franjas i{flex:1;background:var(--c);transition:flex .5s var(--salida)}
-@media (hover:hover){.franjas i:hover{flex:5}}
+.cierre h2{font-size:clamp(2.1rem,8vw,4.6rem);color:var(--coral2);margin-bottom:.3em}
+.cierre p{max-width:48ch;margin-bottom:.8em}
+.cierre .hero-botones{margin:24px 0 38px}
+.franjas{display:flex;height:16px;border-radius:99px;overflow:hidden}
+.franjas i{flex:1;background:var(--c)}
 
 /* ---------- Vista Dueña ---------- */
 .duena{min-height:100vh;max-width:1240px;margin-inline:auto;padding:92px clamp(14px,4vw,40px) 130px;font-family:var(--ui);font-size:1rem}
@@ -481,7 +436,6 @@ body[data-vista="duena"] .switch::before{transform:translateX(100%)}
 .progreso{height:15px;margin:10px 0;border-radius:99px;background:rgba(26,20,25,.16);overflow:hidden}
 .progreso i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--carmesi),var(--coral));width:var(--w,0%);transition:width .9s var(--salida)}
 
-/* Bloque IA de la dueña (Ingresos y mensajes inteligentes, sin horario pico) */
 .ia-admin{
   margin-top:14px;padding:20px 22px;border-radius:26px;
   background:#241B22;border:1.5px solid #4A3945;
@@ -534,10 +488,9 @@ body[data-vista="duena"] .switch::before{transform:translateX(100%)}
   .citas{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
 }
 @media (min-width:860px){
-  .cap-dentro{grid-template-columns:1fr 1fr;gap:72px}
-  .cap:nth-child(even) .cap-texto{order:2}
+  .sec-ia-dentro{grid-template-columns:1fr 1.1fr;gap:64px}
   .agenda{grid-template-columns:1.1fr 1fr;gap:36px}
-  .final{grid-template-columns:1.1fr 1fr;gap:44px}
+  .final{grid-template-columns:1.05fr 1fr;gap:40px}
   .admin-top{grid-template-columns:1fr 1fr}
   .pasos button{font-size:.95rem}
   .total-num b{font-size:1.95rem}
@@ -548,7 +501,7 @@ body[data-vista="duena"] .switch::before{transform:translateX(100%)}
 /* ---------- Menos movimiento ---------- */
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}
-  .capa,.cap-num,.cap-dentro,.tarjeta{transform:none}
+  .capa,.tarjeta,.tarjeta-nu{transform:none}
 }
 </style>
 </head>
@@ -581,134 +534,70 @@ body[data-vista="duena"] .switch::before{transform:translateX(100%)}
 
   <section class="hero" id="hero">
     <div class="capa" aria-hidden="true">
-      <div class="forma f1"></div><div class="forma f2"></div><div class="forma f3"></div><div class="forma f4"></div>
-      <i class="destello d1"></i><i class="destello d2"></i><i class="destello d3"></i>
+      <div class="forma f1"></div><div class="forma f2"></div><div class="forma f3"></div>
+      <i class="destello d1"></i><i class="destello d2"></i>
     </div>
     <div class="hero-arriba">
-      <img class="logo" src="./NeyNails.png" alt="Logotipo de Ney Nails Studio" style="--s:92px" onerror="logoRoto(this)">
+      <img class="logo" src="./NeyNails.png" alt="Logotipo de Ney Nails Studio" style="--s:88px" onerror="logoRoto(this)">
       <button class="estado" id="estado" type="button"><i aria-hidden="true"></i><span id="estado-t">Agenda Abierta</span></button>
     </div>
     <div class="hero-texto">
       <h1>Ney Nails Studio</h1>
-      <p class="hero-sub">Uñas diseñadas con precisión y buen gusto en Monterrey, N.L. Arma tu cotización al momento, consulta a nuestro asistente con IA o aparta tu cita en minutos.</p>
+      <p class="hero-sub">Uñas diseñadas con precisión en Monterrey, N.L. Cotiza con nuestro asistente con IA o aparta tu cita en minutos.</p>
     </div>
     <div class="hero-botones">
-      <button class="boton blanco" type="button" data-cotiza>Cotizar mi set</button>
+      <button class="boton blanco" type="button" data-cotiza>Agendar cita</button>
       <button class="boton linea" type="button" id="ir-ia">Cotizar con Ney IA</button>
     </div>
   </section>
 
-  <div id="capitulos">
-
-    <article class="cap cap-1">
-      <div class="cap-num" aria-hidden="true">1</div>
-      <div class="cap-dentro">
-        <div class="cap-texto">
-          <h2 data-r>Pinta tus uñas</h2>
-          <p data-r>Elige un tono, una forma y un acabado. Luego toca cada uña para pintarla.</p>
-          <p data-r>Prueba el ojo de gato y desliza el dedo sobre la mano: la luz se mueve contigo.</p>
-        </div>
-        <div class="jugar" data-r="zoom">
-          <div class="mano" id="mano"></div>
-          <div class="tocador">
-            <div class="tonos" id="tonos" role="group" aria-label="Tono"></div>
-            <div class="opciones" id="formas" role="group" aria-label="Forma"></div>
-            <div class="opciones" id="acabados" role="group" aria-label="Acabado"></div>
+  <!-- ================= ASISTENTE NEY IA ================= -->
+  <section class="sec-ia" id="sec-ia">
+    <div class="sec-ia-dentro">
+      <div>
+        <h2>Cuéntanos tu idea a Ney IA</h2>
+        <p>Describe con tus palabras el diseño que traes en mente, si requieres retiro previo y tu presupuesto máximo.</p>
+        <p>Nuestra IA analiza tu mensaje, arma la combinación oficial de precios y la carga directo a tu cita en un clic.</p>
+      </div>
+      <div class="ia-panel">
+        <div class="ia-head">
+          <div class="ia-head-l">
+            <img class="logo" src="./NeyNails.png" alt="" style="--s:40px" onerror="logoRoto(this)">
+            <div>
+              <strong>Asistente Ney IA</strong>
+              <small>Cotización inteligente con catálogo real</small>
+            </div>
           </div>
-          <p class="mano-msj" id="mano-msj" aria-live="polite">Te faltan 5 uñas.</p>
-          <div class="centro"><button class="boton" id="llevar" type="button" hidden>Llevar este acabado a mi cita</button></div>
+          <span class="ia-badge">IA Activa</span>
         </div>
-      </div>
-    </article>
 
-    <article class="cap cap-2">
-      <div class="cap-num" aria-hidden="true">2</div>
-      <div class="cap-dentro">
-        <div class="cap-texto">
-          <h2 data-r>Un día en el estudio</h2>
-          <p data-r>Mueve la hora y descubre qué pasa en cada momento.</p>
-          <p data-r>Entre clienta y clienta hay 15 minutos de limpieza, para que tu lugar siempre esté impecable.</p>
-        </div>
-        <div class="jugar reloj" data-r="zoom">
-          <span class="reloj-hora" id="r-hora"></span>
-          <p class="reloj-msj" id="r-msj" aria-live="polite"></p>
-          <div class="dia-barra" id="r-barra" aria-hidden="true"></div>
-          <input type="range" id="r-rango" min="540" max="1200" step="15" value="600" aria-label="Hora del día">
-          <div class="pestanas" id="r-dias" role="group" aria-label="Día">
-            <button type="button" data-d="1" aria-pressed="true">Lun a Vie</button>
-            <button type="button" data-d="6" aria-pressed="false">Sábado</button>
-            <button type="button" data-d="0" aria-pressed="false">Domingo</button>
+        <div class="ia-presupuesto">
+          <div class="ia-presupuesto-top">
+            <label for="ia-pres">Presupuesto máximo</label>
+            <b id="ia-pres-val">$600 MXN</b>
           </div>
+          <input type="range" id="ia-pres" min="150" max="1500" step="50" value="600">
         </div>
+
+        <div class="ia-chips" role="group" aria-label="Ejemplos rápidos">
+          <button type="button" data-ej="Quiero softgel con efecto chrome y 2 uñas con flores 3D">Softgel + chrome + flores 3D</button>
+          <button type="button" data-ej="Traigo gelish puesto y quiero acrílicas tip con francés">Retiro gelish + acrílico francés</button>
+          <button type="button" data-ej="Algo sencillo y elegante para la oficina">Sencillo de oficina</button>
+          <button type="button" data-ej="Un diseño llamativo para boda con pedrería">Especial para boda</button>
+        </div>
+
+        <div class="ia-input-wrap">
+          <textarea id="ia-texto" placeholder="Ejemplo: Quiero uñas de polygel con tip, efecto ojo de gato en todas y 2 uñas con estrellas dibujadas."></textarea>
+          <button class="boton metal" id="ia-generar" type="button">Analizar mi idea y cotizar</button>
+        </div>
+
+        <div id="ia-resultado" aria-live="polite"></div>
       </div>
-    </article>
-
-    <article class="cap cap-3">
-      <div class="cap-num" aria-hidden="true">3</div>
-      <div class="cap-dentro">
-        <div class="cap-texto">
-          <h2 data-r>Cuentas claras, uñas bonitas</h2>
-          <p data-r>Estas son las reglas de la casa. Son pocas y cuidan el tiempo de todas.</p>
-          <p data-r>Desliza las cartas hacia los lados para leerlas.</p>
-        </div>
-        <div class="jugar" data-r="zoom">
-          <div class="mazo" id="mazo"></div>
-          <div class="centro"><button class="boton rosa" id="mazo-sig" type="button">Siguiente carta</button></div>
-        </div>
-      </div>
-    </article>
-
-    <article class="cap cap-4" id="sec-ia">
-      <div class="cap-num" aria-hidden="true">4</div>
-      <div class="cap-dentro">
-        <div class="cap-texto">
-          <h2 data-r>Cuéntanos tu idea a Ney IA</h2>
-          <p data-r>Describe con tus palabras el diseño que traes en mente, si requieres retiro previo y tu presupuesto máximo.</p>
-          <p data-r>Nuestra IA analiza tu mensaje, arma la combinación oficial de precios y la carga directo a tu cita en un clic.</p>
-        </div>
-        <div class="jugar" data-r="zoom">
-          <div class="ia-panel">
-            <div class="ia-head">
-              <div class="ia-head-l">
-                <img class="logo" src="./NeyNails.png" alt="" style="--s:40px" onerror="logoRoto(this)">
-                <div>
-                  <strong>Asistente Ney IA</strong>
-                  <small>Cotización inteligente con catálogo real</small>
-                </div>
-              </div>
-              <span class="ia-badge">IA Activa</span>
-            </div>
-
-            <div class="ia-presupuesto">
-              <div class="ia-presupuesto-top">
-                <label for="ia-pres">Presupuesto máximo</label>
-                <b id="ia-pres-val">$600 MXN</b>
-              </div>
-              <input type="range" id="ia-pres" min="150" max="1500" step="50" value="600">
-            </div>
-
-            <div class="ia-chips" role="group" aria-label="Ejemplos rápidos">
-              <button type="button" data-ej="Quiero softgel con efecto chrome y 2 uñas con flores 3D">Softgel + chrome + flores 3D</button>
-              <button type="button" data-ej="Traigo gelish puesto y quiero acrílicas tip con francés">Retiro gelish + acrílico francés</button>
-              <button type="button" data-ej="Algo sencillo y elegante para la oficina">Sencillo de oficina</button>
-              <button type="button" data-ej="Un diseño llamativo para boda con pedrería">Especial para boda</button>
-            </div>
-
-            <div class="ia-input-wrap">
-              <textarea id="ia-texto" placeholder="Ejemplo: Quiero uñas de polygel con tip, efecto ojo de gato en todas y 2 uñas con estrellas dibujadas."></textarea>
-              <button class="boton metal" id="ia-generar" type="button">Analizar mi idea y cotizar</button>
-            </div>
-
-            <div id="ia-resultado" aria-live="polite"></div>
-          </div>
-        </div>
-      </div>
-    </article>
-  </div>
+    </div>
+  </section>
 
   <!-- ================= COTIZADOR ================= -->
   <section class="cotizador" id="cotizador">
-    <div class="goteo" id="goteo" aria-hidden="true"></div>
     <div class="cot-dentro">
       <h2>Arma tu cita</h2>
       <p>Cuatro pasos y el total siempre a la vista.</p>
@@ -772,17 +661,32 @@ body[data-vista="duena"] .switch::before{transform:translateX(100%)}
               <textarea id="notas" maxlength="400" placeholder="Alergias, largo que prefieres, colores"></textarea>
             </div>
           </div>
+
           <div>
             <h3>Anticipo de $100</h3>
-            <div class="tarjeta inclina">
-              <div class="tarjeta-top"><span class="d-banco"></span><i aria-hidden="true"></i></div>
-              <span class="clabe d-clabe"></span>
-              <small>CLABE interbancaria</small>
-              <small style="margin-top:12px">Beneficiaria<br><strong class="d-titular"></strong></small>
+            <div class="tarjeta-nu inclina">
+              <div class="nu-top">
+                <svg class="nu-logo" viewBox="0 0 88 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Nu">
+                  <path d="M5 42V19C5 10.7157 11.7157 4 20 4C28.2843 4 35 10.7157 35 19V42H26V19C26 15.6863 23.3137 13 20 13C16.6863 13 14 15.6863 14 19V42H5Z" fill="#FFFFFF"/>
+                  <path d="M83 4V27C83 35.2843 76.2843 42 68 42C59.7157 42 53 35.2843 53 27V4H62V27C62 30.3137 64.6863 33 68 33C71.3137 33 74 30.3137 74 27V4H83Z" fill="#FFFFFF"/>
+                </svg>
+                <div class="nu-mc" aria-hidden="true"><i></i><i></i></div>
+              </div>
+              <div class="nu-mid">
+                <div>
+                  <span class="nu-clabe d-clabe"></span>
+                  <span class="nu-label">CLABE interbancaria · <span class="d-banco"></span></span>
+                </div>
+                <div class="nu-chip" aria-hidden="true"></div>
+              </div>
+              <div class="nu-bot">
+                <span class="nu-titular d-titular"></span>
+              </div>
               <button class="boton copiar" type="button">Copiar CLABE</button>
             </div>
             <p class="plazo">Envíalo hoy antes de las 12:00 am. <strong class="d-plazo"></strong></p>
           </div>
+
           <div>
             <h3>Políticas</h3>
             <ul class="politicas">
@@ -814,15 +718,15 @@ body[data-vista="duena"] .switch::before{transform:translateX(100%)}
   <footer class="cierre">
     <div class="forma f1" aria-hidden="true"></div>
     <div>
-      <h2 data-r>Nos vemos en el estudio</h2>
-      <p data-r class="d-dir"></p>
-      <p data-r>Lunes a viernes, citas de 10:00 am a 6:30 pm. Sábados, de 10:30 am a 2:00 pm. Domingos cerrado.</p>
-      <div class="hero-botones" data-r>
+      <h2>Nos vemos en el estudio</h2>
+      <p class="d-dir"></p>
+      <p>Lunes a viernes, citas de 10:00 am a 6:30 pm (comida de 1:00 pm a 3:00 pm). Sábados, de 10:30 am a 2:00 pm. Domingos cerrado.</p>
+      <div class="hero-botones">
         <a class="boton rosa" id="wa-pie" target="_blank" rel="noopener">Escribir por WhatsApp</a>
         <a class="boton linea" id="mapa-pie" target="_blank" rel="noopener">Cómo llegar</a>
       </div>
       <div class="franjas" aria-hidden="true">
-        <i style="--c:#C81D52"></i><i style="--c:#E11D60"></i><i style="--c:#F27D7D"></i><i style="--c:#FFA4A4"></i><i style="--c:#FFF5F8"></i><i style="--c:#CBD5E1"></i><i style="--c:#6E1230"></i>
+        <i style="--c:#C81D52"></i><i style="--c:#E11D60"></i><i style="--c:#820AD1"></i><i style="--c:#F27D7D"></i><i style="--c:#FFA4A4"></i><i style="--c:#CBD5E1"></i>
       </div>
     </div>
   </footer>
@@ -983,7 +887,7 @@ const $ = id => document.getElementById(id);
 const $$ = (sel, raiz = document) => [...raiz.querySelectorAll(sel)];
 const limita = (n, a = 0, b = 1) => Math.min(b, Math.max(a, n));
 const calmado = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const COLORES = ["#C81D52", "#E11D60", "#F27D7D", "#FFA4A4", "#FFFFFF", "#CBD5E1"];
+const COLORES = ["#C81D52", "#E11D60", "#820AD1", "#F27D7D", "#FFA4A4", "#FFFFFF"];
 const SUAVE = "cubic-bezier(.16,1,.3,1)";
 const vibra = patron => { try { if (navigator.vibrate) navigator.vibrate(patron); } catch (e) {} };
 const anima = (el, cuadros, op) => (!calmado && el && el.animate) ? el.animate(cuadros, op) : null;
@@ -1159,7 +1063,7 @@ function pintaPlazo() {
 }
 
 /* =====================================================
-   Textos fijos
+   Textos fijos y Scroll
    ===================================================== */
 document.documentElement.classList.add("js");
 function pintaDatos() {
@@ -1172,64 +1076,18 @@ $$(".d-titular").forEach(el => { el.textContent = CONFIG.titular; });
 $("wa-pie").href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent("Hola, me gustaría información sobre una cita en Ney Nails Studio.")}`;
 $$(".copiar").forEach(b => b.addEventListener("click", copiaClabe));
 
-/* =====================================================
-   Scroll: lectura, capítulos y goteo
-   ===================================================== */
-const caps = $$(".cap");
-let altos = [];
-caps.forEach((cap, i) => {
-  const t = document.createElement("div");
-  t.className = "tramos";
-  t.setAttribute("aria-hidden", "true");
-  t.innerHTML = caps.map((_, j) => `<i class="${j < i ? "hecho" : j === i ? "actual" : ""}"></i>`).join("");
-  cap.append(t);
-});
-$("goteo").innerHTML = [62, 118, 48, 92, 152, 76, 46, 108, 60, 134, 82, 54].map((h, i) => `<i style="--h:${h}px;--k:${1 + (i * 5 % 4) * .45}"></i>`).join("");
-
-function midecaps() {
-  altos = caps.map(c => c.offsetHeight);
-  caps.forEach((c, i) => c.style.setProperty("--tope", Math.min(0, innerHeight - altos[i]) + "px"));
-}
-function acomoda() {
-  if (document.body.dataset.vista === "clienta") midecaps();
-  pinta();
-}
 let pendiente = false;
 function pide() { if (!pendiente) { pendiente = true; requestAnimationFrame(pinta); } }
 function pinta() {
   pendiente = false;
   const vh = innerHeight, y = scrollY, total = document.documentElement.scrollHeight - vh;
   $("lectura").style.setProperty("--leido", (total > 0 ? limita(y / total) * 100 : 0) + "%");
-  if (document.body.dataset.vista !== "clienta") return;
-  if (y < vh * 1.3) $("hero").style.setProperty("--y", y);
-  let arriba = $("capitulos").getBoundingClientRect().top;
-  caps.forEach((c, i) => {
-    const alto = altos[i] || vh, abajo = arriba + alto;
-    c.style.setProperty("--p", limita((arriba + alto / 2 - vh / 2) / vh, -1, 1).toFixed(3));
-    c.style.setProperty("--avance", limita((vh - arriba) / alto).toFixed(3));
-    c.style.setProperty("--tapa", i < caps.length - 1 ? limita((vh - abajo) / vh).toFixed(3) : 0);
-    arriba = abajo;
-  });
-  const cot = $("cotizador").getBoundingClientRect().top;
-  $("goteo").style.setProperty("--g", limita((vh - cot) / (vh * .85)).toFixed(3));
+  if (document.body.dataset.vista === "clienta" && y < vh * 1.2) {
+    $("hero").style.setProperty("--y", y);
+  }
 }
 addEventListener("scroll", pide, { passive: true });
-addEventListener("resize", acomoda);
-addEventListener("load", acomoda);
-if (document.fonts && document.fonts.ready) document.fonts.ready.then(acomoda);
-if ("ResizeObserver" in window) {
-  const ro = new ResizeObserver(() => { midecaps(); pide(); });
-  caps.forEach(c => ro.observe(c));
-}
-function observa() {
-  if (!("IntersectionObserver" in window)) { $$("[data-r]").forEach(el => el.classList.add("visto")); return; }
-  const io = new IntersectionObserver(entradas => entradas.forEach(en => {
-    if (!en.isIntersecting) return;
-    en.target.classList.add("visto");
-    io.unobserve(en.target);
-  }), { threshold: .12 });
-  $$("[data-r]").forEach(el => io.observe(el));
-}
+addEventListener("resize", pinta);
 function desliza(top) { scrollTo({ top, behavior: calmado ? "auto" : "smooth" }); }
 const arribaDe = el => el.getBoundingClientRect().top + scrollY;
 
@@ -1242,29 +1100,6 @@ $$(".inclina").forEach(t => {
   });
   ["pointerleave", "pointercancel"].forEach(ev => t.addEventListener(ev, () => { t.style.setProperty("--rx", "0deg"); t.style.setProperty("--ry", "0deg"); }));
 });
-
-/* =====================================================
-   Capítulo 1: mano
-   ===================================================== */
-const TONOS = [
-  ["Rosa mexicano", "#E11D60"], ["Carmesí", "#C81D52"], ["Coral", "#F27D7D"],
-  ["Rosa suave", "#FFA4A4"], ["Plateado", "linear-gradient(135deg,#CBD5E1,#FFFFFF 45%,#94A3B8)"], ["Vino", "#6E1230"]
-];
-const FORMAS = {
-  Almendra: t => t < .6 ? .5 * Math.sqrt(1 - Math.pow(1 - t / .6, 2)) : .5,
-  Cuadrada: t => t < .07 ? .5 * (.86 + .14 * Math.sqrt(1 - Math.pow(1 - t / .07, 2))) : .5,
-  Coffin: t => t < .55 ? .25 + .25 * t / .55 : .5,
-  Stiletto: t => t < .7 ? Math.max(.025, .5 * Math.pow(t / .7, .75)) : .5
-};
-function siluetaUna(f) {
-  const ts = [0, .015, .04, .07, .12, .2, .3, .42, .55, .68, .8, .87, .93, .97, 1];
-  const medio = ts.map(t => FORMAS[f](t) * (t > .8 ? Math.sqrt(1 - Math.pow((t - .8) / .2, 2) * .93) : 1));
-  const der = ts.map((t, i) => `${((.5 + medio[i]) * 100).toFixed(1)}% ${(t * 100).toFixed(1)}%`);
-  const izq = ts.map((t, i) => `${((.5 - medio[i]) * 100).toFixed(1)}% ${(t * 100).toFixed(1)}%`).reverse();
-  return `polygon(${[...der, ...izq].join(",")})`;
-}
-const ACABADOS = { Liso: "liso", Chrome: "chrome", "Ojo de gato": "gato", "Francés": "frances" };
-const mano = { tono: 0, forma: "Almendra", acabado: "liso", lista: false };
 
 function grupo(caja, opciones, activo, alElegir) {
   caja.innerHTML = "";
@@ -1281,164 +1116,12 @@ function grupo(caja, opciones, activo, alElegir) {
     caja.append(b);
   });
 }
-TONOS.forEach(([nombre, color], i) => {
-  const b = document.createElement("button");
-  b.type = "button";
-  b.className = "tono";
-  b.style.setProperty("--c", color);
-  b.setAttribute("aria-label", nombre);
-  b.setAttribute("aria-pressed", i === 0);
-  b.addEventListener("click", () => {
-    mano.tono = i;
-    [...$("tonos").children].forEach(x => x.setAttribute("aria-pressed", x === b));
-    vibra(10);
-  });
-  $("tonos").append(b);
-});
-$("mano").style.setProperty("--forma", siluetaUna("Almendra"));
-grupo($("formas"), Object.keys(FORMAS).map(f => [f, f]), "Almendra", f => {
-  mano.forma = f;
-  $("mano").style.setProperty("--forma", siluetaUna(f));
-});
-grupo($("acabados"), Object.entries(ACABADOS), "liso", a => {
-  mano.acabado = a;
-  $$(".una.pinta").forEach(u => { u.dataset.a = a; });
-});
-["Pulgar", "Índice", "Medio", "Anular", "Meñique"].forEach((dedo, i) => {
-  const b = document.createElement("button");
-  b.type = "button";
-  b.className = "dedo";
-  b.style.setProperty("--h", [150, 204, 226, 206, 166][i] + "px");
-  b.setAttribute("aria-label", "Pintar uña: " + dedo);
-  b.innerHTML = '<span class="una"><span class="color"></span><span class="efecto"></span></span>';
-  b.addEventListener("click", () => {
-    const u = b.firstElementChild, r = u.getBoundingClientRect(), color = TONOS[mano.tono][1];
-    u.classList.remove("pinta");
-    void u.offsetWidth;
-    u.style.setProperty("--e", color);
-    u.dataset.a = mano.acabado;
-    u.classList.add("pinta");
-    gotas(r.left + r.width / 2, r.top + 40, mano.tono === 4 ? "#94A3B8" : color);
-    vibra(15);
-    const faltan = 5 - $$(".una.pinta").length;
-    if (faltan) $("mano-msj").textContent = `${faltan === 1 ? "Te falta 1 uña" : `Te faltan ${faltan} uñas`}.`;
-    else if (!mano.lista) {
-      mano.lista = true;
-      $("mano-msj").textContent = "Quedaron muy bonitas. Sigue combinando o llévalo a tu cita.";
-      $("llevar").hidden = false;
-      granConfeti();
-      vibra([40, 30, 80]);
-    }
-  });
-  $("mano").append(b);
-});
-$("mano").addEventListener("pointermove", e => {
-  const r = $("mano").getBoundingClientRect();
-  $("mano").style.setProperty("--mx", limita((e.clientX - r.left) / r.width) * 100 + "%");
-});
-$("llevar").addEventListener("click", () => {
-  const extra = { frances: 0, chrome: 1, gato: 4 }[mano.acabado];
-  if (extra != null) { cot.extras[extra] = 1; refrescaCotizacion(); brinda(`Agregamos: ${EXTRAS[extra][0]}`); }
-  guia(extra != null ? "Ya sumé tu acabado favorito. Ahora elige el servicio base." : "Color liso, un clásico incluido en la mayoría de los servicios.");
-  irPaso(1);
-});
-$("ir-ia").addEventListener("click", () => desliza(arribaDe($("sec-ia"))));
 
 /* =====================================================
-   Capítulo 2: reloj del estudio
+   Asistente Ney IA (NLP interno + Presupuesto)
    ===================================================== */
-let diaReloj = 1;
-function pintaReloj() {
-  const m = +$("r-rango").value, j = jornada(diaReloj), pos = x => (x - 540) / 660 * 100;
-  const [h, ampm] = hora12(m).split(" ");
-  $("r-hora").innerHTML = `${h} <small>${ampm}</small>`;
-  let msj;
-  if (!j) msj = "Los domingos el estudio descansa.";
-  else if (m < j.ini) msj = `Estamos preparando la mesa. La primera cita entra a las ${hora12(j.ini)}.`;
-  else if (j.comida && m >= COMIDA[0] && m < COMIDA[1]) msj = "Hora de comida. De 1:00 pm a 3:00 pm no hay citas.";
-  else if (m < j.fin) msj = "Estamos en horario de citas. Este puede ser tu lugar.";
-  else if (m === j.fin) msj = `Última cita del día: ${hora12(j.fin)}.`;
-  else msj = `La última cita ya entró a las ${hora12(j.fin)}. Agenda para otro día.`;
-  if ($("r-msj").textContent !== msj) $("r-msj").textContent = msj;
-  $("r-barra").innerHTML = (j ? `<i style="--a:${pos(j.ini)}%;--b:${pos(j.fin) - pos(j.ini)}%"></i>` : "") +
-    (j && j.comida ? `<i class="comida" style="--a:${pos(COMIDA[0])}%;--b:${pos(COMIDA[1]) - pos(COMIDA[0])}%"></i>` : "") +
-    `<b style="--x:${pos(m)}%"></b>`;
-  $("r-rango").setAttribute("aria-valuetext", hora12(m));
-}
-$("r-rango").addEventListener("input", pintaReloj);
-$("r-dias").addEventListener("click", e => {
-  const b = e.target.closest("button");
-  if (!b) return;
-  diaReloj = +b.dataset.d;
-  [...$("r-dias").children].forEach(x => x.setAttribute("aria-pressed", x === b));
-  pintaReloj();
-});
-pintaReloj();
+$("ir-ia").addEventListener("click", () => desliza(arribaDe($("sec-ia")) - 70));
 
-/* =====================================================
-   Capítulo 3: cartas de políticas
-   ===================================================== */
-let cartas = [
-  ["$100", "Anticipo para apartar", "Se envía antes de las 12:00 am del mismo día en que agendas.", "#C81D52", "#fff"],
-  ["15 min", "De tolerancia", "Si se pasa ese tiempo, la cita se cancela para no mover a las demás.", "#1A1419", "#fff"],
-  ["24 h", "Para cambios o cancelaciones", "Avisa con un día de anticipación y conservas tu anticipo.", "#FFA4A4", "#1A1419"],
-  ["8 pm", "Recordatorio", "La noche anterior te recordamos tu cita.", "linear-gradient(135deg,#E2E8F0 0%,#FFFFFF 45%,#94A3B8 100%)", "#1A1419"],
-  ["3 h", "Anticipación mínima", "Puedes agendar el mismo día, siempre que falten al menos 3 horas.", "#6E1230", "#fff"]
-].map(([dato, titulo, texto, c, t]) => {
-  const el = document.createElement("div");
-  el.className = "carta";
-  el.style.cssText = `--c:${c};--t:${t}`;
-  el.innerHTML = `<b>${dato}</b><div><strong>${titulo}</strong><p>${texto}</p></div>`;
-  $("mazo").append(el);
-  return el;
-});
-let lanzando = false;
-function acomodaMazo() {
-  cartas.forEach((c, i) => {
-    c.style.zIndex = 10 - i;
-    c.style.opacity = i < 4 ? 1 : 0;
-    c.style.transform = `translateY(${i * 12}px) scale(${1 - i * .05}) rotate(${[0, 2, -1.8, 1.2, 0][i]}deg)`;
-    c.setAttribute("aria-hidden", i > 0);
-  });
-}
-function lanza(dir) {
-  if (lanzando) return;
-  lanzando = true;
-  const c = cartas[0];
-  c.classList.remove("arrastra");
-  c.style.transform = `translateX(${dir * 125}%) rotate(${dir * 20}deg)`;
-  c.style.opacity = 0;
-  vibra(16);
-  setTimeout(() => { cartas.push(cartas.shift()); acomodaMazo(); lanzando = false; }, calmado ? 0 : 280);
-}
-{
-  let x0 = null, dx = 0;
-  $("mazo").addEventListener("pointerdown", e => {
-    if (lanzando || !cartas[0].contains(e.target)) return;
-    x0 = e.clientX; dx = 0;
-    cartas[0].classList.add("arrastra");
-    try { $("mazo").setPointerCapture(e.pointerId); } catch (err) {}
-  });
-  $("mazo").addEventListener("pointermove", e => {
-    if (x0 == null) return;
-    dx = e.clientX - x0;
-    cartas[0].style.transform = `translateX(${dx}px) rotate(${dx / 16}deg)`;
-  });
-  const suelta = () => {
-    if (x0 == null) return;
-    x0 = null;
-    cartas[0].classList.remove("arrastra");
-    if (Math.abs(dx) > 80) lanza(Math.sign(dx)); else acomodaMazo();
-  };
-  $("mazo").addEventListener("pointerup", suelta);
-  $("mazo").addEventListener("pointercancel", suelta);
-}
-$("mazo-sig").addEventListener("click", () => lanza(1));
-acomodaMazo();
-
-/* =====================================================
-   Capítulo 4: Asistente IA para clientas (NLP interno + Presupuesto)
-   ===================================================== */
 let propuestaIA = null;
 $("ia-pres").addEventListener("input", () => {
   $("ia-pres-val").textContent = `${pesos(+$("ia-pres").value)} MXN`;
@@ -1471,7 +1154,6 @@ function analizaIdeaIA() {
   const extras = {};
   let motivo = "Según lo que nos describiste";
 
-  // Detectar intención de retiro
   if (/(traigo|tengo|quitar|retiro|retirar)/.test(t)) {
     if (/acrilic/.test(t)) retiro = 15;
     else if (/(softgel|gel x|gelx)/.test(t)) retiro = 16;
@@ -1480,7 +1162,6 @@ function analizaIdeaIA() {
     else if (/gelish/.test(t)) retiro = 19;
   }
 
-  // Detectar servicio base
   if (/retoque|mantenimiento/.test(t)) {
     if (/rubber/.test(t)) base = 9;
     else if (/bano.*polygel|polygel.*natural/.test(t)) base = 10;
@@ -1504,16 +1185,15 @@ function analizaIdeaIA() {
     base = 2;
   }
 
-  // Recomendaciones por ocasión si no especificó servicio base
   if (base == null) {
     if (/boda|fiesta|graduacion|gala|llamativ/.test(t)) {
       base = presupuesto >= 550 ? 4 : 8;
-      extras[1] = 1; // Chrome todas
-      extras[28] = 4; // Cristales medianos
+      extras[1] = 1;
+      extras[28] = 4;
       motivo = "Para un evento especial te recomendamos una extensión elegante con brillo";
     } else if (/oficina|sencill|discret|natural|diario|trabajo/.test(t)) {
       base = presupuesto >= 300 ? 3 : 2;
-      if (presupuesto >= 350) extras[0] = 1; // Francés todas
+      if (presupuesto >= 350) extras[0] = 1;
       motivo = "Para un look limpio y duradero de oficina";
     } else {
       base = presupuesto <= 200 ? 2 : presupuesto <= 320 ? 3 : presupuesto <= 450 ? 8 : 5;
@@ -1521,7 +1201,6 @@ function analizaIdeaIA() {
     }
   }
 
-  // Detectar extras
   const nUñas = extraerCantidad(t, /(\d+)\s*(?:unas?|dedos?)|en\s*(\d+)/, 2);
   if (/frances|baby boomer/.test(t)) {
     if (/todas|todo el set|set completo/.test(t)) extras[0] = 1;
@@ -1805,8 +1484,8 @@ function irPaso(p, silencio) {
 $("pasos").addEventListener("click", e => { const b = e.target.closest("button"); if (b) irPaso(+b.dataset.p); });
 $("atras").addEventListener("click", () => irPaso(cot.paso - 1));
 $("sigue").addEventListener("click", () => cot.paso < 4 ? irPaso(cot.paso + 1) : aparta());
-$$("[data-cotiza]").forEach(b => b.addEventListener("click", () => desliza(arribaDe($("cotizador")))));
-$("estado").addEventListener("click", () => desliza(arribaDe($("cotizador"))));
+$$("[data-cotiza]").forEach(b => b.addEventListener("click", () => desliza(arribaDe($("cotizador")) - 68)));
+$("estado").addEventListener("click", () => desliza(arribaDe($("cotizador")) - 68));
 $("marca").addEventListener("click", () => desliza(0));
 
 /* ---------- Calendario ---------- */
@@ -2186,7 +1865,7 @@ function ponVista(v) {
   $$(".switch button").forEach(b => b.setAttribute("aria-pressed", b.dataset.ir === v));
   document.querySelector('meta[name="theme-color"]').content = v === "duena" ? "#1A1419" : "#C81D52";
   if (v === "duena") { pintaDuena(true); scrollTo(0, 0); }
-  else { pintaDatos(); pintaEstado(); acomoda(); scrollTo(0, scrollClienta); }
+  else { pintaDatos(); pintaEstado(); scrollTo(0, scrollClienta); }
   pide();
 }
 function cambiaVista(v, x, y) {
@@ -2222,7 +1901,7 @@ pintaRetiros();
 pintaExtras();
 pintaFoto();
 refrescaCotizacion();
-acomoda();
+pinta();
 
 setInterval(() => { pintaPlazo(); pintaEstado(); }, 30000);
 addEventListener("storage", e => {
@@ -2241,8 +1920,7 @@ function entrar() {
   $("acceso").classList.add("abierto");
   $("acceso").inert = true;
   document.body.classList.remove("bloqueado");
-  acomoda();
-  setTimeout(observa, 280);
+  pinta();
 }
 $("acceso").addEventListener("click", entrar);
 if (location.hash === "#duena") ponVista("duena");
